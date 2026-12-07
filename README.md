@@ -34,15 +34,26 @@ Actual EdgeZ 0.1.16 screenshots, with the custom appearance and privacy crops. C
 |---|---|
 | <a href="media/screenshots/plugins.png"><img src="media/screenshots/plugins.png" alt="Modular plugins" width="310"></a> | <a href="media/screenshots/quick-settings.png"><img src="media/screenshots/quick-settings.png" alt="Quick Settings" width="310"></a> |
 
-| Niri Workspaces | Learning |
+| Niri Workspaces | Settings |
 |---|---|
-| <a href="media/screenshots/niri.png"><img src="media/screenshots/niri.png" alt="Niri Workspaces" width="310"></a> | <a href="media/screenshots/learning.png"><img src="media/screenshots/learning.png" alt="Learning" width="310"></a> |
+| <a href="media/screenshots/niri.png"><img src="media/screenshots/niri.png" alt="Niri Workspaces" width="310"></a> | <a href="media/screenshots/settings.png"><img src="media/screenshots/settings.png" alt="Settings" width="310"></a> |
 
-| Settings | Workspace practice |
-|---|---|
-| <a href="media/screenshots/settings.png"><img src="media/screenshots/settings.png" alt="Settings" width="310"></a> | <a href="media/screenshots/niri-practice.png"><img src="media/screenshots/niri-practice.png" alt="Workspace practice" width="310"></a> |
+### Audio Visualizer
+
+Turn your screen edges into a live, customizable audio spectrum. Choose playback audio or microphone input, configure colors, frequency ranges and strip size, and control playback visualization through approved gestures and commands. Microphone use requires explicit Android consent; playback support depends on the device and audio route. Real-device screenshot coming soon.
 
 [Full screenshot gallery](media/README.md). Niri shows virtual workspaces, not privileged Android task management.
+
+## Build your own plugins
+
+**Your ideas, your plugins.** EdgeZ is designed to make small custom extensions easy to create — by hand or with an AI coding assistant (vibe coding).
+
+- Write a plugin in JavaScript or TypeScript using the EdgeZ SDK.
+- Define actions, settings, panels and supported Android interactions through the shared API.
+- Package it as a `.edgez` file and import it into the app. No rebuilding the engine or Android SDK required for ordinary script plugins.
+- Test locally, review the exact requested permissions, and share your plugin through GitHub Releases if you wish.
+
+**Developer SDK and documentation — coming soon.** A working internal developer preview already includes starter templates, CLI packaging and validation tools, TypeScript definitions, examples and API guides. Public distribution is pending a licensing and release review. AI-generated code still needs testing and permission review. The engine remains closed-source.
 
 EdgeZ checks this repository when its settings app is opened. The APK signature must match the installed app. Official plugin code is bundled in the signed APK; existing plugin configuration and previously approved permissions are retained, and new permissions are not granted automatically.
 
