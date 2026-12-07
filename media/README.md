@@ -14,3 +14,7 @@ Real device captures from EdgeZ 0.1.16 (Xiaomi, custom appearance). Screenshots 
 | Quick Settings | [PNG](screenshots/quick-settings.png) |
 | Niri | [PNG](screenshots/niri.png) |
 | Niri practice | [PNG](screenshots/niri-practice.png) |
+
+## Promotional illustrations
+
+AI-generated concepts, not screenshots: [Spotlight](posters/spotlight.png) · [Gestures](posters/gestures.png) · [Modular plugins](posters/plugins.png).

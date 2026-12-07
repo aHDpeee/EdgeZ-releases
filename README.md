@@ -8,6 +8,16 @@ Download the latest signed preview from [Releases](https://github.com/aHDpeee/Ed
 
 A modular Android interaction environment. Search, gestures, keyboard shortcuts, configurable controls and virtual workspaces work through a shared plugin engine.
 
+### Promotional illustrations
+
+<p align="center">
+  <a href="media/posters/spotlight.png"><img src="media/posters/spotlight.png" alt="Spotlight concept poster" width="31%"></a>
+  <a href="media/posters/gestures.png"><img src="media/posters/gestures.png" alt="Gestures concept poster" width="31%"></a>
+  <a href="media/posters/plugins.png"><img src="media/posters/plugins.png" alt="Modular plugins concept poster" width="31%"></a>
+</p>
+
+*Promotional concept illustrations (AI-generated), not actual UI captures. See the real interface below.*
+
 ### Real device screenshots
 
 Actual EdgeZ 0.1.16 screenshots, with the custom appearance and privacy crops. Click any preview for the full capture.
