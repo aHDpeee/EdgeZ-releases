@@ -90,6 +90,10 @@ These are experimental owner-distributed builds, not a Play Store release. Some 
 
 Never upload device data, private settings, signing keys or credentials here.
 
+## Roadmap and distribution
+
+[Public roadmap](ROADMAP.md) · [Distribution and licensing status](DISTRIBUTION.md).
+
 ## Community and support
 
 [Contributing and plugin proposals](CONTRIBUTING.md) · [Report a bug or suggest a feature](https://github.com/aHDpeee/EdgeZ-releases/issues/new/choose) · [Discussions](https://github.com/aHDpeee/EdgeZ-releases/discussions) · [Security reporting](SECURITY.md).
