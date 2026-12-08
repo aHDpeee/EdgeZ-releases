@@ -6,6 +6,7 @@
 
 [![Download Android APK](https://img.shields.io/badge/Download-APK-FF7028?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
 [![Developer SDK](https://img.shields.io/badge/Developer-SDK-232323?style=for-the-badge)](sdk/README.md)
+[![Website](https://img.shields.io/badge/EdgeZ-Website-555555?style=for-the-badge)](https://ahdpeee.github.io/EdgeZ-releases/)
 
 [![Engine release](https://img.shields.io/github/v/release/aHDpeee/EdgeZ-releases?label=engine)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
 ![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84)
