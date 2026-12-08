@@ -88,3 +88,7 @@ EdgeZ checks this repository when its settings app is opened. The APK signature 
 These are experimental owner-distributed builds, not a Play Store release. Some Android/HyperOS features require explicit permissions and physical-device verification. Engine source and development history are not distributed here. Plugin archives and binaries are supplied without an open-source license except for separately identified third-party components.
 
 Never upload device data, private settings, signing keys or credentials here.
+
+## Community and support
+
+[Contributing and plugin proposals](CONTRIBUTING.md) · [Report a bug or suggest a feature](https://github.com/aHDpeee/EdgeZ-releases/issues/new/choose) · [Discussions](https://github.com/aHDpeee/EdgeZ-releases/discussions) · [Security reporting](SECURITY.md).

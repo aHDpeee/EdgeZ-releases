@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and community discussion
+    url: https://github.com/aHDpeee/EdgeZ-releases/discussions
+    about: Ask questions about EdgeZ or share workflows.
+  - name: Private vulnerability report
+    url: https://github.com/aHDpeee/EdgeZ-releases/security/advisories/new
+    about: Report security issues privately.

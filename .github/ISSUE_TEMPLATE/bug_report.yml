@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible engine, SDK, or plugin issue
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private device data, credentials, or security vulnerabilities. Use private vulnerability reporting for security issues.
+  - type: input
+    id: versions
+    attributes:
+      label: Engine and plugin/SDK versions
+      placeholder: EdgeZ 0.1.16, Gestures 0.x
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Android version and device model (if relevant)
+    validations:
+      required: false
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized diagnostics or screenshots
+      description: Remove private messages, notification contents, tokens, and identifying details.

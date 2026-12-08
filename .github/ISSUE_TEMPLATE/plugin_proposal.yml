@@ -1,0 +1,40 @@
+name: Plugin proposal
+description: Propose a community plugin for maintainer review
+labels: [plugin-proposal]
+body:
+  - type: input
+    id: identity
+    attributes:
+      label: Plugin ID, version, license and compatible engine version
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source repository and release asset links
+    validations:
+      required: true
+  - type: input
+    id: digest
+    attributes:
+      label: SHA-256 of the .edgez package
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose and usage
+    validations:
+      required: true
+  - type: textarea
+    id: grants
+    attributes:
+      label: Permissions, commands, dependencies, and safe disable/revoke behavior
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Device and SDK validation evidence
+    validations:
+      required: true
