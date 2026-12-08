@@ -23,7 +23,7 @@ This is a directional roadmap, not a promise of delivery dates. Track changes in
 
 - Refine the public SDK documentation and compatibility notes.
 - Add useful starter examples, test fixtures and migration guides.
-- Review SDK distribution licensing separately from the closed engine.
+- Maintain the MIT-licensed SDK separately from the closed engine.
 - Collect community plugin proposals; review provenance, permissions and device behavior.
 
 ## Longer-term exploration

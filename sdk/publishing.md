@@ -99,6 +99,8 @@ live assertion that a particular release is currently published.
 
 ## Release checklist
 
+SDK examples and templates are MIT-licensed. Include their copyright and MIT permission notice when redistributing copies or substantial portions; your own original plugin additions may use your chosen license. The generated starter README carries this notice. See [SDK LICENSE](LICENSE).
+
 - Stable namespaced ID, incremented version, explicit license.
 - Least privileges; declare optional providers only when necessary.
 - README: purpose, controls, configuration, permissions, fallback and limits.

@@ -7,7 +7,7 @@
   "entry": "main.js",
   "author": "SDK example",
   "description": "Displays battery percentage and display refresh rate.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "capabilities": [
     "sdk.runtime",
     "sdk.system.power",

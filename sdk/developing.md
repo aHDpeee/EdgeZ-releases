@@ -34,7 +34,7 @@ Requirements: Python 3.10+ and Node.js 20+ (JS syntax check and TS compiler). Fo
 npm ci --ignore-scripts --prefix tooling
 ~~~
 
-Create a project with an ID in the plugin- namespace. Choose your own license; the default UNLICENSED does not assert permission to redistribute your plugin.
+Create a project with an ID in the plugin- namespace. Choose a license for your own original work; the default UNLICENSED does not assert permission to redistribute it. The SDK templates are MIT-licensed; preserve the included template notice in the generated README when distributing substantial portions of that code. See [SDK license](LICENSE).
 
 ~~~sh
 python3 edgez.py create my-plugin --id plugin-my-plugin --lang ts

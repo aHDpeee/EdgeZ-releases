@@ -89,6 +89,16 @@ class CliTest(unittest.TestCase):
         p=self.root/lang
         self.cli("create",p,"--id","plugin-"+lang,"--lang",lang)
         return p
+    def test_template_license_preserved(self):
+        p=self.project("js")
+        expected=(edgez.SDK/"LICENSE").read_bytes()
+        self.assertIn(expected,(p/"README.md").read_bytes())
+        out=self.root/"licensed.edgez"
+        self.cli("package",p,"--out",out)
+        with zipfile.ZipFile(out) as z:
+            self.assertIn(expected,z.read("README.md"))
+            self.assertEqual("UNLICENSED",json.loads(z.read("manifest.json"))["license"])
+
     def test_package_lessons_validate_and_pack(self):
         item = {"id":"start","title":"Start","explanation":"Practice only","question":"Which option?",
                 "choices":["One","Two"],"answer":1}

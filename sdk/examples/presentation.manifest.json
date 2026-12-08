@@ -7,7 +7,7 @@
   "entry": "main.js",
   "author": "EdgeZ",
   "description": "On-demand foreground view with a canvas and host-routed buttons.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "capabilities": ["sdk.runtime", "sdk.ui.presentation"],
   "commands": [],
   "dependencies": {}

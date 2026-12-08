@@ -7,7 +7,7 @@
   "entry": "main.js",
   "author": "SDK example",
   "description": "Own-surface shader SDK example. Requires Android 13+ for effects.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "capabilities": [
     "sdk.runtime",
     "sdk.events.viewport",

@@ -606,7 +606,11 @@ def create(args):
     (dest/"src").mkdir()
     (dest/"manifest.json").write_text(json.dumps(m,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     (dest/"src"/("main."+lang)).write_bytes(source)
-    (dest/"README.md").write_text("# "+m["name"]+"\n\nBuild with the EdgeZ SDK CLI. Review permissions before enabling.\n",encoding="utf-8")
+    notice = (SDK/"LICENSE").read_text(encoding="utf-8")
+    (dest/"README.md").write_text("# "+m["name"]+"\n\nBuild with the EdgeZ SDK CLI. Review permissions before enabling.\n\n"
+        "## EdgeZ SDK template notice\n\nThe inherited starter template is MIT-licensed. "
+        "This notice does not license the plugin author's independent additions. "
+        "Preserve it when redistributing template-derived code.\n\n"+notice,encoding="utf-8")
     print(f"Created {dest}. Run: python3 edgez.py package {dest} --out <name>.edgez")
 
 

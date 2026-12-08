@@ -14,7 +14,7 @@ Publish your own `.edgez` release with a checksum, explicit license, documentati
 
 ## Documentation and SDK feedback
 
-Open a focused issue or pull request with a clear explanation and relevant tests. Discuss substantial code changes before investing in them. See [SDK distribution notice](sdk/NOTICE.md); do not assume an open-source license or a general redistribution grant.
+Open a focused issue or pull request with a clear explanation and relevant tests. Discuss substantial code changes before investing in them. SDK contributions are submitted under [MIT](sdk/LICENSE); retain copyright and license notices and submit only material you are entitled to license. The engine and official packages outside the SDK are not covered by MIT.
 
 ## Bug reports
 
