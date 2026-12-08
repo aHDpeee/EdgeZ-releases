@@ -18,4 +18,6 @@ Checksum validation is not a substitute for publisher trust, code review, or a f
 
 ## Published APK scan
 
-[EdgeZ v0.1.16 VirusTotal report](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection) — 0/65 detections in the report supplied on 2026-12-08. Two engines timed out and six could not process the file type. The SHA-256 matches the published release asset: `8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5`. This scan does not establish that the APK is free of vulnerabilities or malicious behavior. New APKs require separate verification.
+[EdgeZ v0.1.16 VirusTotal report](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection) — 0/65 detections, independently retrieved via the API (analysis 2026-12-08 12:15 UTC). Two engines timed out and six could not process the file type. The SHA-256 matches the published release asset: `8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5`. This scan does not establish that the APK is free of vulnerabilities or malicious behavior. New APKs require separate verification.
+
+[Latest engine release scan report](https://github.com/aHDpeee/EdgeZ-releases/releases/latest/download/virustotal-report.json). Automatic verification is part of the private release workflow; its public output is bound to the exact APK SHA-256. A missing or failed report is not evidence of safety.
