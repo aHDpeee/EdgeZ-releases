@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "engineVersion": "0.1.16",
+  "purpose": "Informational web directory, not an engine update feed",
+  "bundle": {
+    "url": "https://github.com/aHDpeee/EdgeZ-releases/releases/download/v0.1.16/EdgeZ-plugins.zip",
+    "sha256": "2e98207ed5b7f0d7185b6e708108b1a03b739900a62ad2cc306158d6f48c2e3e"
+  },
+  "plugins": [
+    {
+      "id": "plugin-audio-visualizer",
+      "name": "Audio Visualizer",
+      "version": "0.2.5",
+      "description": "Adaptive mirrored spectrum from playback or microphone.",
+      "license": "UNLICENSED",
+      "archive": "plugin-audio-visualizer.edgez",
+      "sha256": "cbe0739175f2410f89079ae08a72e99606b845be6058a71e6b777c05bd5ec84f",
+      "bytes": 16174
+    },
+    {
+      "id": "plugin-automate",
+      "name": "Automate Bridge",
+      "version": "0.1.3",
+      "description": "Named, explicitly configured outbound Automate flows and broadcasts.",
+      "license": "UNLICENSED",
+      "archive": "plugin-automate.edgez",
+      "sha256": "96aa3b8e6d0b753a4c777a20cabdcc0560300b657fac0f3c2bc1fef003bfc755",
+      "bytes": 6576
+    },
+    {
+      "id": "plugin-brightness",
+      "name": "Extended Brightness",
+      "version": "0.1.4",
+      "description": "Script-owned nonlinear display response and bounded color veil.",
+      "license": "UNLICENSED",
+      "archive": "plugin-brightness.edgez",
+      "sha256": "072fee8ef18145136e43cb581796ab293e09e5ca27d276054a613d0c287070b4",
+      "bytes": 9154
+    },
+    {
+      "id": "plugin-floating-camera",
+      "name": "Floating camera",
+      "version": "0.1.2",
+      "description": "Rounded square camera preview, swipe camera selection, rotary shader cycling and tap-to-save filtered photos.",
+      "license": "UNLICENSED",
+      "archive": "plugin-floating-camera.edgez",
+      "sha256": "3904cd55f2e82064e1f4e32102f13bb981d4971ba3360bb8039aa59e76ac47a7",
+      "bytes": 6575
+    },
+    {
+      "id": "plugin-focus",
+      "name": "Focus Mode",
+      "version": "0.2.6",
+      "description": "Timed fullscreen focus session with configurable rotary action selector.",
+      "license": "UNLICENSED",
+      "archive": "plugin-focus.edgez",
+      "sha256": "354e0dfa96fa8e2cac608c6366484af1bc184b1117e0cb079c8a68421332001a",
+      "bytes": 30930
+    },
+    {
+      "id": "plugin-gestures",
+      "name": "Gestures",
+      "version": "0.7.8",
+      "description": "Experimental script-owned edge gestures using the shared SDK.",
+      "license": "UNLICENSED",
+      "archive": "plugin-gestures.edgez",
+      "sha256": "01eb4db488ae887dce6e902a08acf15adb994a0081fdc78cc30898e05b439ab7",
+      "bytes": 59270
+    },
+    {
+      "id": "plugin-hotkeys",
+      "name": "Hotkeys",
+      "version": "0.1.4",
+      "description": "Independent physical keyboard shortcuts, default remaps and sequences.",
+      "license": "UNLICENSED",
+      "archive": "plugin-hotkeys.edgez",
+      "sha256": "614aa6a5afad471b0cdbae3e4fdcfa7cce7a96a6b4282be2c9507317b175ae64",
+      "bytes": 21623
+    },
+    {
+      "id": "plugin-interaction",
+      "name": "Interaction Mode",
+      "version": "0.2.2",
+      "description": "One-shot real screen inspection with laser, pinch, pan and rotary shader selection.",
+      "license": "UNLICENSED",
+      "archive": "plugin-interaction.edgez",
+      "sha256": "1a8b11b2272eea4424e38e8111be60603d5093098565472a5306fea957d88518",
+      "bytes": 7858
+    },
+    {
+      "id": "plugin-launcher",
+      "name": "Alphabet Home",
+      "version": "0.1.16",
+      "description": "Alphabetical home screen with dual-sided continuous letter selection and groups.",
+      "license": "UNLICENSED",
+      "archive": "plugin-launcher.edgez",
+      "sha256": "9c7a23c51475364f7001938bcc089235e8e9f8ac77b899d2bd63adc586b993da",
+      "bytes": 46289
+    },
+    {
+      "id": "plugin-niri",
+      "name": "Niri Workspaces",
+      "version": "0.3.15",
+      "description": "Virtual horizontal app strips and dynamic workspaces, direct navigation and workspace picker.",
+      "license": "UNLICENSED",
+      "archive": "plugin-niri.edgez",
+      "sha256": "d58b45cf3b3161e62f98e2dac474fd0ecab75d2899099726fa8764e3af04fcc0",
+      "bytes": 40062
+    },
+    {
+      "id": "plugin-notifications",
+      "name": "Notifications",
+      "version": "0.1.6",
+      "description": "Active Android notifications, local text filtering, tap to open and hold to dismiss.",
+      "license": "UNLICENSED",
+      "archive": "plugin-notifications.edgez",
+      "sha256": "d34727bbd4cd3e40ecd3f88519f82db6a6cdd19a70e9c6f8c4315be3ff887574",
+      "bytes": 16472
+    },
+    {
+      "id": "plugin-quick-settings",
+      "name": "Quick Settings",
+      "version": "0.1.10",
+      "description": "Rounded stateful control center with direct supported toggles, separate tap/hold targets, sliders and explicit system fallbacks.",
+      "license": "UNLICENSED",
+      "archive": "plugin-quick-settings.edgez",
+      "sha256": "24c06300cbcd9435c3d01bd888683104f5b87d5fd381b3df18a9e202ea4bd96e",
+      "bytes": 48341
+    },
+    {
+      "id": "plugin-shaders",
+      "name": "Screen Shaders",
+      "version": "0.3.6",
+      "description": "Script-owned effect chains for explicitly consented real screen pixels.",
+      "license": "UNLICENSED",
+      "archive": "plugin-shaders.edgez",
+      "sha256": "7b776f8abbd204a735021313a82a07ebdada18017527e254ca30e6a8dd7808b5",
+      "bytes": 16492
+    },
+    {
+      "id": "plugin-spotlight-obsidian",
+      "name": "Spotlight · Obsidian",
+      "version": "0.1.1",
+      "description": "Optional URI command provider for opening, searching and creating Obsidian notes in configured vaults.",
+      "license": "UNLICENSED",
+      "archive": "plugin-spotlight-obsidian.edgez",
+      "sha256": "545e1adfce476098441c12f840cf73d7e8691179ab653635c6dc3ad88165825f",
+      "bytes": 6421
+    },
+    {
+      "id": "plugin-spotlight",
+      "name": "Spotlight",
+      "version": "0.4.33",
+      "description": "Search apps and reviewed commands across EdgeZ plugins; typed argument entry and explicit command execution.",
+      "license": "UNLICENSED",
+      "archive": "plugin-spotlight.edgez",
+      "sha256": "1a2deafe56401cd0d01237c6dd09132b603b4765d371bb926a5e72cb1b5e05f4",
+      "bytes": 96228
+    },
+    {
+      "id": "plugin-status-bar",
+      "name": "Status Bar",
+      "version": "0.1.9",
+      "description": "Multi-row status HUD with 113 individually selectable Android information fields and adjustable camera/island exclusion.",
+      "license": "UNLICENSED",
+      "archive": "plugin-status-bar.edgez",
+      "sha256": "efe0ca2bffc632f198737fb9ca20a36384d946af4e37757d8569e3943dd5b77f",
+      "bytes": 94771
+    }
+  ]
+}

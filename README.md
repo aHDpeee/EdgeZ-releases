@@ -65,6 +65,10 @@ Turn your screen edges into a live, customizable audio spectrum. Choose playback
 
 [Full screenshot gallery](media/README.md). Niri shows virtual workspaces, not privileged Android task management.
 
+## Plugin directory
+
+[Explore the 16 official plugins and propose your own](catalog/README.md). The web directory is informational; importing and approving packages remain explicit actions in EdgeZ.
+
 ## Build your own plugins
 
 **Your ideas, your plugins.** EdgeZ is designed to make small custom extensions easy to create — by hand or with an AI coding assistant (vibe coding).
