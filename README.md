@@ -1,5 +1,7 @@
 # EdgeZ — Android preview releases
 
+![EdgeZ — Your Android. Your rules.](media/social-preview.png)
+
 APK and official plugin packages for the EdgeZ Android gesture and shell engine.
 
 Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install as an update over the existing app; do not uninstall to update. Android may require approval for sideloading.
