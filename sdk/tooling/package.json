@@ -1,0 +1,9 @@
+{
+  "name": "edgez-sdk-tooling",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build-time compiler for the standalone EdgeZ SDK",
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

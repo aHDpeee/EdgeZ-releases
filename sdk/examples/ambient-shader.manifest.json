@@ -1,0 +1,20 @@
+{
+  "id": "plugin-ambient-shader",
+  "name": "Ambient Shader",
+  "version": "1.0.0",
+  "minSdk": 1,
+  "maxSdk": 1,
+  "entry": "main.js",
+  "author": "SDK example",
+  "description": "Own-surface shader SDK example. Requires Android 13+ for effects.",
+  "license": "UNLICENSED",
+  "capabilities": [
+    "sdk.runtime",
+    "sdk.events.viewport",
+    "sdk.system.sensor-readings",
+    "sdk.overlay",
+    "sdk.graphics"
+  ],
+  "commands": [],
+  "dependencies": {}
+}

@@ -1,0 +1,578 @@
+{
+  "version": 6,
+  "settings": [
+    {
+      "key": "placement",
+      "label": "Open from",
+      "type": "choice",
+      "default": "bottom",
+      "options": [
+        "top",
+        "bottom",
+        "left",
+        "right",
+        "center"
+      ],
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-wifi",
+      "label": "Wi-Fi",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-mobile",
+      "label": "Mobile data",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-bluetooth",
+      "label": "Bluetooth",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-hotspot",
+      "label": "Hotspot",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-reader",
+      "label": "Reading mode",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-vpn",
+      "label": "Happ VPN",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-passwords",
+      "label": "Bitwarden",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-flashlight",
+      "label": "Flashlight",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-screenshot",
+      "label": "Screenshot",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-screen-record",
+      "label": "Screen recording",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-location",
+      "label": "Location",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-battery",
+      "label": "Battery saver",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-vibrate",
+      "label": "Vibrate",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-dark",
+      "label": "Dark theme",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-rotation",
+      "label": "Auto rotate",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-airplane",
+      "label": "Airplane mode",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-nfc",
+      "label": "NFC",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-dnd",
+      "label": "Do not disturb",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-brightness",
+      "label": "Brightness",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-volume",
+      "label": "Media volume",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-auto-brightness",
+      "label": "Adaptive brightness",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "show-mute",
+      "label": "Media mute",
+      "type": "toggle",
+      "default": true,
+      "description": "",
+      "aliases": []
+    },
+    {
+      "key": "inline-sliders",
+      "label": "Inline brightness and volume sliders",
+      "type": "toggle",
+      "default": true,
+      "description": "Adjust both levels directly in the control center on supporting hosts. Falls back to separate screens on older hosts.",
+      "aliases": [
+        "brightness",
+        "volume",
+        "slider"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "layout",
+      "label": "Panel layout",
+      "description": "",
+      "presentation": "sheet",
+      "keys": [
+        "placement",
+        "inline-sliders"
+      ]
+    },
+    {
+      "id": "network",
+      "label": "Network and apps",
+      "description": "",
+      "presentation": "page",
+      "editor": "toggle-grid",
+      "keys": [
+        "show-wifi",
+        "show-mobile",
+        "show-bluetooth",
+        "show-hotspot",
+        "show-reader",
+        "show-vpn",
+        "show-passwords"
+      ]
+    },
+    {
+      "id": "system",
+      "label": "System controls",
+      "description": "",
+      "presentation": "page",
+      "editor": "toggle-grid",
+      "keys": [
+        "show-flashlight",
+        "show-screenshot",
+        "show-screen-record",
+        "show-location",
+        "show-battery",
+        "show-vibrate",
+        "show-dark",
+        "show-rotation",
+        "show-airplane",
+        "show-nfc",
+        "show-dnd"
+      ]
+    },
+    {
+      "id": "sliders",
+      "label": "Sliders",
+      "description": "",
+      "presentation": "sheet",
+      "editor": "toggle-grid",
+      "keys": [
+        "show-brightness",
+        "show-volume",
+        "show-auto-brightness",
+        "show-mute"
+      ]
+    }
+  ],
+  "bindingTemplates": [],
+  "repeatTemplates": [
+    {
+      "id": "tile-order",
+      "label": "Tile order",
+      "description": "Drag visible built-in and custom tiles into order. Hidden and inactive positions are preserved. Manual position rules remain available.",
+      "maxRows": 32,
+      "variants": [
+        {
+          "name": "tile-position",
+          "label": "Position a tile",
+          "fields": [
+            {
+              "label": "Built-in tile",
+              "type": "choice",
+              "options": [
+                "wifi",
+                "mobile",
+                "bluetooth",
+                "hotspot",
+                "reader",
+                "vpn",
+                "passwords",
+                "flashlight",
+                "screenshot",
+                "screen-record",
+                "location",
+                "battery",
+                "vibrate",
+                "dark",
+                "rotation",
+                "airplane",
+                "nfc",
+                "dnd",
+                "brightness",
+                "auto-brightness",
+                "mute",
+                "volume"
+              ]
+            },
+            {
+              "label": "Position",
+              "type": "integer",
+              "min": 1,
+              "max": 32
+            }
+          ]
+        },
+        {
+          "name": "custom-tile-position",
+          "label": "Position a custom tile",
+          "fields": [
+            {
+              "label": "Custom tile ID",
+              "type": "text",
+              "maxLength": 31
+            },
+            {
+              "label": "Position",
+              "type": "integer",
+              "min": 1,
+              "max": 32
+            }
+          ]
+        }
+      ],
+      "ordering": {
+        "visibilityPrefix": "show-",
+        "customNodes": [
+          "tile",
+          "app-tile",
+          "action-tile"
+        ]
+      }
+    },
+    {
+      "id": "simple-tiles",
+      "label": "Custom tiles",
+      "description": "Add or replace an app tile or a supported action. Existing advanced KDL command blocks remain editable in source.",
+      "maxRows": 32,
+      "variants": [
+        {
+          "name": "app-tile",
+          "label": "Open app",
+          "fields": [
+            {
+              "label": "Tile ID",
+              "type": "text",
+              "maxLength": 31
+            },
+            {
+              "label": "Label",
+              "type": "text",
+              "maxLength": 60
+            },
+            {
+              "label": "App package ID",
+              "type": "text",
+              "maxLength": 160
+            }
+          ]
+        },
+        {
+          "name": "action-tile",
+          "label": "Run action",
+          "fields": [
+            {
+              "label": "Tile ID",
+              "type": "text",
+              "maxLength": 31
+            },
+            {
+              "label": "Label",
+              "type": "text",
+              "maxLength": 60
+            },
+            {
+              "label": "Action",
+              "type": "choice",
+              "options": [
+                "android.flashlight",
+                "android.screenshot",
+                "android.quick-settings",
+                "audio.toggle-vibrate",
+                "display.toggle-auto-brightness",
+                "display.toggle-dark-theme",
+                "display.toggle-rotation",
+                "media.mute"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "action-tile",
+          "label": "Open web link",
+          "fields": [
+            {
+              "label": "Tile ID",
+              "type": "text",
+              "maxLength": 31
+            },
+            {
+              "label": "Label",
+              "type": "text",
+              "maxLength": 60
+            },
+            {
+              "label": "Action",
+              "type": "choice",
+              "options": [
+                "android.open-uri"
+              ]
+            },
+            {
+              "label": "HTTP(S) URL",
+              "type": "text",
+              "maxLength": 256
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "readings",
+      "label": "Pinned system readings",
+      "description": "Search the shared status catalog and pin individual read-only readings to the control center.",
+      "maxRows": 64,
+      "variants": [
+        {
+          "name": "reading",
+          "label": "Pin reading",
+          "fields": [
+            {
+              "label": "Reading",
+              "type": "choice",
+              "options": [
+                "clock",
+                "date",
+                "weekday",
+                "seconds",
+                "timezone",
+                "utc-offset",
+                "locale",
+                "uptime",
+                "clock-format",
+                "battery",
+                "charging",
+                "charge-status",
+                "plug-type",
+                "battery-health",
+                "battery-temperature",
+                "battery-voltage",
+                "battery-current",
+                "average-current",
+                "battery-charge",
+                "battery-energy",
+                "power-save",
+                "thermal",
+                "screen-width",
+                "screen-height",
+                "orientation",
+                "density",
+                "refresh",
+                "brightness",
+                "auto-brightness",
+                "interactive",
+                "locked",
+                "secure",
+                "cutout-width",
+                "cutout-height",
+                "manufacturer",
+                "brand",
+                "model",
+                "android",
+                "api-level",
+                "patch",
+                "architectures",
+                "cpu-cores",
+                "music",
+                "ringer",
+                "audio-output",
+                "fixed-volume",
+                "media-volume",
+                "media-mute",
+                "media-max",
+                "call-volume",
+                "call-mute",
+                "call-max",
+                "ring-volume",
+                "ring-mute",
+                "ring-max",
+                "system-volume",
+                "system-mute",
+                "system-max",
+                "notification-volume",
+                "notification-mute",
+                "notification-max",
+                "alarm-volume",
+                "alarm-mute",
+                "alarm-max",
+                "ram",
+                "ram-total",
+                "ram-usage",
+                "ram-low",
+                "ram-threshold",
+                "storage-free",
+                "storage-total",
+                "storage-usage",
+                "heap",
+                "heap-limit",
+                "awake-time",
+                "connected",
+                "validated",
+                "internet",
+                "metered",
+                "transport",
+                "download",
+                "upload",
+                "wifi-transport",
+                "cellular-transport",
+                "ethernet-transport",
+                "vpn-transport",
+                "bluetooth-transport",
+                "wifi-enabled",
+                "bluetooth-enabled",
+                "location-enabled",
+                "airplane-mode",
+                "auto-rotate",
+                "dark-theme",
+                "dnd",
+                "notification-access",
+                "battery-exemption",
+                "screen-timeout",
+                "font-scale",
+                "nfc",
+                "data-saver",
+                "mic-muted",
+                "audio-mode",
+                "write-settings",
+                "keyboards",
+                "input-devices",
+                "app-count",
+                "sensor-count",
+                "foreground-app",
+                "engine-connected",
+                "active-plugins",
+                "command-count",
+                "overlay-count",
+                "safe-mode"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rootActionTemplates": [
+    {
+      "id": "advanced-tiles",
+      "label": "Advanced tile actions",
+      "node": "tile",
+      "argumentNode": "arg",
+      "secondaryNode": "hold",
+      "secondaryArgumentNode": "hold-arg",
+      "maxRows": 32,
+      "keyLength": 31,
+      "labelLength": 60
+    }
+  ]
+}

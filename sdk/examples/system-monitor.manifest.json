@@ -1,0 +1,20 @@
+{
+  "id": "plugin-system-monitor",
+  "name": "System Monitor",
+  "version": "1.0.1",
+  "minSdk": 1,
+  "maxSdk": 1,
+  "entry": "main.js",
+  "author": "SDK example",
+  "description": "Displays battery percentage and display refresh rate.",
+  "license": "UNLICENSED",
+  "capabilities": [
+    "sdk.runtime",
+    "sdk.system.power",
+    "sdk.system.display",
+    "sdk.events.viewport",
+    "sdk.overlay"
+  ],
+  "commands": [],
+  "dependencies": {}
+}

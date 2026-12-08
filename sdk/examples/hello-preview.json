@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "layout": "hud",
+  "title": "Hello",
+  "states": [
+    {
+      "label": "Initial",
+      "lines": [
+        "Hello, EdgeZ!"
+      ]
+    },
+    {
+      "label": "Viewport changed",
+      "lines": [
+        "1080"
+      ]
+    }
+  ]
+}

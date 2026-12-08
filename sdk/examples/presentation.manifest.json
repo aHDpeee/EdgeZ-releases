@@ -1,0 +1,14 @@
+{
+  "id": "plugin-presentation",
+  "name": "Foreground plugin screen",
+  "version": "0.1.0",
+  "minSdk": 1,
+  "maxSdk": 1,
+  "entry": "main.js",
+  "author": "EdgeZ",
+  "description": "On-demand foreground view with a canvas and host-routed buttons.",
+  "license": "UNLICENSED",
+  "capabilities": ["sdk.runtime", "sdk.ui.presentation"],
+  "commands": [],
+  "dependencies": {}
+}

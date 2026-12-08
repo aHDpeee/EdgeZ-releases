@@ -1,0 +1,3 @@
+sdk/tooling/node_modules/
+sdk/**/__pycache__/
+sdk/*.pyc

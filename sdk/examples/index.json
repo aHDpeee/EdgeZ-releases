@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "revision": 72,
+  "entries": [
+    {
+      "key": "hello",
+      "category": "Examples",
+      "id": "plugin-hello",
+      "version": "1.0.1",
+      "files": {
+        "manifest.json": {
+          "source": "manifest.json",
+          "sha256": "73c791735560a91824484265c0179b9fb8267b20c880ca4a89edad79636de653"
+        },
+        "main.js": {
+          "source": "hello.js",
+          "sha256": "0cfef886ab5d4c43eadf809b1ff022ea2015e8e5c9c7b0c7950b3b2bd9c4763b"
+        },
+        "README.md": {
+          "source": "hello.README.md",
+          "sha256": "86acee19657bfd0aa6c359dda4cee7e8521bad01cb7dfe13b6565c6588989204"
+        },
+        "assets/preview.json": {
+          "source": "hello-preview.json",
+          "sha256": "d665e93353ea426510d9f4e7f270c8d59c46fae1fc8090af90a572c0314a5b8b"
+        }
+      }
+    },
+    {
+      "key": "system-monitor",
+      "category": "Utilities",
+      "id": "plugin-system-monitor",
+      "version": "1.0.1",
+      "files": {
+        "manifest.json": {
+          "source": "system-monitor.manifest.json",
+          "sha256": "52b4bdc9c19d6fb10225c4a44864736cdf95d068f461b8a5536794c22a9b237d"
+        },
+        "main.js": {
+          "source": "system-monitor.js",
+          "sha256": "5d4b1627cae04f6b12b855bb8693cea6bbce3c0b1fea9f0cb23bf904434b0029"
+        },
+        "README.md": {
+          "source": "system-monitor.README.md",
+          "sha256": "a4f7a7e5322ebd988875434e48469529c1bdf333e9fae5fcc17bf696f2a467d9"
+        },
+        "assets/preview.json": {
+          "source": "system-monitor-preview.json",
+          "sha256": "fc7f94f3628657b1054c579ff1ba51b89fd3455af00fb3ea7dd9f18ad58fcc9c"
+        }
+      }
+    },
+    {
+      "key": "gestures",
+      "category": "Utilities",
+      "id": "plugin-gestures",
+      "version": "0.7.8",
+      "files": {
+        "manifest.json": {
+          "source": "gestures.manifest.json",
+          "sha256": "edf86c84910a93bb4306d1fa47b4f550692ca0c7f2f2a0d527a0184aecc774c3"
+        },
+        "main.js": {
+          "source": "gestures.js",
+          "sha256": "32bf594c3ad4b5e4809d9de1724cce7202b4f4be5fb929b859bb2b181f15ad48"
+        },
+        "README.md": {
+          "source": "gestures.README.md",
+          "sha256": "4225d06802d6dc3596ab72c0edac4b56edfe426db8efc664d26d979d94031d81"
+        },
+        "settings.schema.json": {
+          "source": "gestures.settings.schema.json",
+          "sha256": "ea2bba027924f6d9a2a8b43a17c4f2cc2b18c991915e9126dff9d88218a7d019"
+        }
+      }
+    },
+    {
+      "key": "shaders",
+      "category": "Utilities",
+      "id": "plugin-shaders",
+      "version": "0.3.6",
+      "files": {
+        "manifest.json": {
+          "source": "shaders.manifest.json",
+          "sha256": "41dcc8126fcac2b750fad82e3bfc4f70bf4d04d8ed8540f4abbb6671ac2f3511"
+        },
+        "main.js": {
+          "source": "shaders.js",
+          "sha256": "f87e5ce9651639a78dfbea9d3df11cd98b60373db4557858a7462dbd7ca7e4bb"
+        },
+        "README.md": {
+          "source": "shaders.README.md",
+          "sha256": "7508b36d4df20f4d91943fc05c4e19b4dab94701bdb38319c5a516dad783164c"
+        },
+        "settings.schema.json": {
+          "source": "shaders.settings.schema.json",
+          "sha256": "4277e573c63918c5e8f0724721e70c49b1e85e67cdf13afb518e3aab4fc81793"
+        }
+      }
+    },
+    {
+      "key": "spotlight",
+      "category": "Utilities",
+      "id": "plugin-spotlight",
+      "version": "0.4.33",
+      "files": {
+        "manifest.json": {
+          "source": "spotlight.manifest.json",
+          "sha256": "f97426b7fe3a2ffe03f426c18e2e1ca06b82928b6830330f4bac4b1209a3b63e"
+        },
+        "main.js": {
+          "source": "spotlight.js",
+          "sha256": "c25c0585236cbe49e1054af7e5f7361a591eab7923185dd5f2ee799b3990e5ca"
+        },
+        "README.md": {
+          "source": "spotlight.README.md",
+          "sha256": "342f33766f16f2197e19c2fb3623658301597635cb35dba530d6a9f828a2745d"
+        },
+        "settings.schema.json": {
+          "source": "spotlight.settings.schema.json",
+          "sha256": "0a587eb8aa785c6f6fded64346db0b880785379f3c7e58bf1e3905471ed1bb9a"
+        }
+      }
+    },
+    {
+      "key": "brightness",
+      "category": "Utilities",
+      "id": "plugin-brightness",
+      "version": "0.1.4",
+      "files": {
+        "manifest.json": {
+          "source": "brightness.manifest.json",
+          "sha256": "26de2038a6338b80d300f1b791e88216553c6976c99ccbd61c2efcf7a81ea09d"
+        },
+        "main.js": {
+          "source": "brightness.js",
+          "sha256": "18c1786ae46f6405ea45e6058f385deda3b80eb9e0684db9343a82eae5524224"
+        },
+        "README.md": {
+          "source": "brightness.README.md",
+          "sha256": "01894ccdecdd58aadc67835ee7848778bb40d8fc5d8bd98b979b25bd904ef8fb"
+        },
+        "settings.schema.json": {
+          "source": "brightness.settings.schema.json",
+          "sha256": "2d2a7c8b53d68ddf0fb6090c2c963f037635d6227cb1dd68bda70c1d2dc609ec"
+        }
+      }
+    },
+    {
+      "key": "interaction",
+      "category": "Utilities",
+      "id": "plugin-interaction",
+      "version": "0.2.2",
+      "files": {
+        "manifest.json": {
+          "source": "interaction.manifest.json",
+          "sha256": "8a0a420bbd20cdd3636b77d1a275fda4176287ab1fc94df1451890d92a5e58a5"
+        },
+        "main.js": {
+          "source": "interaction.js",
+          "sha256": "12a6ac81a277c2bd378db7b96920e3a468419d146737726da251b58c97748c2a"
+        },
+        "README.md": {
+          "source": "interaction.README.md",
+          "sha256": "ccd362c572abf51c497e3eed1afa4c21cc17ee717523ccdf237c82e51cc8bc50"
+        },
+        "settings.schema.json": {
+          "source": "interaction.settings.schema.json",
+          "sha256": "392acefed114f6c08d602ec10eed350d359461bbf0d8909db34f3cedae031079"
+        }
+      }
+    },
+    {
+      "key": "niri",
+      "category": "Utilities",
+      "id": "plugin-niri",
+      "version": "0.3.15",
+      "files": {
+        "manifest.json": {
+          "source": "niri.manifest.json",
+          "sha256": "8dcf994c650b7d03ae75999fcab9a5e77c16dca0ec0a0e832f69a9e36c680c08"
+        },
+        "main.js": {
+          "source": "niri.js",
+          "sha256": "f2e8bbd537504caba40f526f3a489fb2e7e9bd88c3e49a8374290cef11effb5f"
+        },
+        "README.md": {
+          "source": "niri.README.md",
+          "sha256": "649979e3df562078dfa4d7bce247d9f10dd530142dfb63f17fd01f7794c17c96"
+        },
+        "settings.schema.json": {
+          "source": "niri.settings.schema.json",
+          "sha256": "381a1838d917efd38e0a84c7a8420a112bde1ab196c120dbce9a1b0e9d10a8e1"
+        }
+      }
+    },
+    {
+      "key": "hotkeys",
+      "category": "Utilities",
+      "id": "plugin-hotkeys",
+      "version": "0.1.4",
+      "files": {
+        "manifest.json": {
+          "source": "hotkeys.manifest.json",
+          "sha256": "ad651af2ea5cd27b2316f8f9612469af1135e5f02e8b1f851c2a5ccfa0564c08"
+        },
+        "main.js": {
+          "source": "hotkeys.js",
+          "sha256": "5ab4cefdb182548f2d172839d43abe0867fdc5d766ff3603b6386f25aadb177b"
+        },
+        "README.md": {
+          "source": "hotkeys.README.md",
+          "sha256": "df3e5a639d973a224be330585921f35bb273899a4f81f42b231c58e5bdc7384a"
+        },
+        "settings.schema.json": {
+          "source": "hotkeys.settings.schema.json",
+          "sha256": "471c20efe87db0cabaf8980f5b353fb11e50793e6c26204c8bd24b78173cda9c"
+        }
+      }
+    }
+  ]
+}

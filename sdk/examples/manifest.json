@@ -1,0 +1,20 @@
+{
+  "id": "plugin-hello",
+  "name": "Hello",
+  "version": "1.0.1",
+  "minSdk": 1,
+  "maxSdk": 1,
+  "entry": "main.js",
+  "author": "SDK example",
+  "description": "A local SDK example.",
+  "license": "UNLICENSED",
+  "capabilities": [
+    "sdk.runtime",
+    "sdk.commands",
+    "sdk.storage",
+    "sdk.events.viewport",
+    "sdk.overlay"
+  ],
+  "commands": [],
+  "dependencies": {}
+}

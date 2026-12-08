@@ -59,7 +59,16 @@ Turn your screen edges into a live, customizable audio spectrum. Choose playback
 - Package it as a `.edgez` file and import it into the app. No rebuilding the engine or Android SDK required for ordinary script plugins.
 - Test locally, review the exact requested permissions, and share your plugin through GitHub Releases if you wish.
 
-**Developer SDK and documentation — coming soon.** A working internal developer preview already includes starter templates, CLI packaging and validation tools, TypeScript definitions, examples and API guides. Public distribution is pending a licensing and release review. AI-generated code still needs testing and permission review. The engine remains closed-source.
+**[Developer SDK and documentation — public preview](sdk/README.md)** · [Quickstart](sdk/developing.md) · [Download SDK](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/sdk-v0.1.16).
+
+The SDK includes starter templates, a CLI for packaging and validation, TypeScript definitions, examples, and API guides. Create a minimal panel with Python 3.10+ and Node.js 20+ (no Gradle or Android SDK):
+
+```sh
+python3 edgez.py create my-panel --id plugin-my-panel --template panel
+python3 edgez.py package my-panel --out my-panel.edgez
+```
+
+Run these commands from the extracted SDK directory. Import the resulting package in **Plugins → Add plugins → Import ZIP**, review its permissions, enable it, and open its panel. AI-generated code still needs testing and permission review. The engine remains closed-source. See [SDK distribution notice](sdk/NOTICE.md); no open-source license is implied.
 
 EdgeZ checks this repository when its settings app is opened. The APK signature must match the installed app. Official plugin code is bundled in the signed APK; existing plugin configuration and previously approved permissions are retained, and new permissions are not granted automatically.
 

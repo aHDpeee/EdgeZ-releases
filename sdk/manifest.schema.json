@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EdgeZ SDK v1 manifest",
+  "description": "Editor guidance only. CLI and Android host enforce dependency and command-capability relationships and additional byte-level constraints.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "version",
+    "minSdk",
+    "maxSdk",
+    "entry",
+    "author",
+    "description",
+    "license",
+    "capabilities",
+    "commands",
+    "dependencies"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^plugin-[a-z0-9-]{1,57}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]{0,2})\\.(0|[1-9][0-9]{0,2})\\.(0|[1-9][0-9]{0,2})$"
+    },
+    "minSdk": {
+      "type": "integer",
+      "const": 1
+    },
+    "maxSdk": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "entry": {
+      "const": "main.js"
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 2048
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "capabilities": {
+      "type": "array",
+      "maxItems": 48,
+      "uniqueItems": true,
+      "contains": {
+        "const": "sdk.runtime"
+      },
+      "items": {
+        "enum": [
+          "command.android",
+          "command.audio",
+          "command.automate",
+          "command.display",
+          "command.input",
+          "command.media",
+          "command.termux",
+          "sdk.audio.visualization",
+          "sdk.audio.microphone",
+          "sdk.camera.preview",
+          "sdk.camera.save",
+          "sdk.screen.inspect",
+          "sdk.audio.autostart",
+          "sdk.commands",
+          "sdk.commands.discover",
+          "sdk.display.magnification",
+          "sdk.display.output",
+          "sdk.events.viewport",
+          "sdk.feedback.haptic",
+          "sdk.graphics",
+          "sdk.input.capture",
+          "sdk.input.multitouch",
+          "sdk.input.keys",
+          "sdk.input.keyboard",
+          "sdk.input.path",
+          "sdk.overlay",
+          "sdk.runtime",
+          "sdk.screen.effects",
+          "sdk.storage",
+          "sdk.system.apps",
+          "sdk.system.audio",
+          "sdk.system.controls",
+          "sdk.system.notifications",
+          "sdk.system.device",
+          "sdk.system.display",
+          "sdk.system.foreground",
+          "sdk.system.health",
+          "sdk.system.input",
+          "sdk.system.network",
+          "sdk.system.power",
+          "sdk.system.resources",
+          "sdk.system.sensor-readings",
+          "sdk.system.sensors",
+          "sdk.system.time",
+          "sdk.timers",
+          "sdk.ui.session",
+          "sdk.ui.panel",
+          "sdk.ui.home",
+          "sdk.ui.presentation",
+          "sdk.ui.transitions",
+          "sdk.system.contacts",
+          "sdk.system.shortcuts",
+          "sdk.documents.search",
+          "sdk.commands.search-publish",
+          "sdk.commands.search-query",
+          "sdk.commands.external-trigger"
+        ]
+      }
+    },
+    "commands": {
+      "type": "array",
+      "maxItems": 128,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]{0,63}\\.[a-z][a-z0-9.-]{0,127}$"
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "maxProperties": 8,
+      "propertyNames": {
+        "pattern": "^plugin-[a-z0-9-]{1,57}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]{0,2})\\.(0|[1-9][0-9]{0,2})\\.(0|[1-9][0-9]{0,2})$"
+      }
+    },
+    "documentation": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://"
+    },
+    "optionalCommandProviders": {
+      "type": "array",
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^plugin-[a-z0-9-]{1,57}$"
+      }
+    },
+    "exportPanel": {
+      "type": "boolean",
+      "default": true,
+      "description": "Set false to suppress the automatic host open-panel command while retaining separately approved panel capability."
+    }
+  }
+}

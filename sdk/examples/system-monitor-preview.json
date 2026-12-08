@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "layout": "hud",
+  "title": "System Monitor",
+  "states": [
+    {
+      "label": "Sample",
+      "lines": [
+        "73% · 120 Hz"
+      ]
+    },
+    {
+      "label": "Unavailable",
+      "lines": [
+        "Battery unavailable"
+      ]
+    }
+  ]
+}
