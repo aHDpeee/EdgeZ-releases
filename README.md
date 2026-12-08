@@ -2,7 +2,16 @@
 
 ![EdgeZ — Your Android. Your rules.](media/social-preview.png)
 
-APK and official plugin packages for the EdgeZ Android gesture and shell engine.
+**A modular Android desktop environment for your own interaction workflow.** Search, gesture bindings, virtual workspaces and optional JavaScript/TypeScript plugins — without root.
+
+[![Download Android APK](https://img.shields.io/badge/Download-APK-FF7028?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
+[![Developer SDK](https://img.shields.io/badge/Developer-SDK-232323?style=for-the-badge)](sdk/README.md)
+
+[![Engine release](https://img.shields.io/github/v/release/aHDpeee/EdgeZ-releases?label=engine)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
+![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84)
+![No root](https://img.shields.io/badge/root-not%20required-blue)
+[![Downloads](https://img.shields.io/github/downloads/aHDpeee/EdgeZ-releases/v0.1.16/EdgeZ.apk?label=v0.1.16%20APK%20downloads)](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/v0.1.16)
+![Engine source](https://img.shields.io/badge/engine-closed--source-555555)
 
 Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install as an update over the existing app; do not uninstall to update. Android may require approval for sideloading.
 
