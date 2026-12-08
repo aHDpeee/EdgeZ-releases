@@ -10,7 +10,8 @@ Download the latest signed preview from [Releases](https://github.com/aHDpeee/Ed
 
 Voluntary donations help support EdgeZ development and testing. Donations do not unlock features or grant special access.
 
-[T-Bank (RUB)](https://t.tb.ru/pm_short/3sNBANyqZbJ) · [Crypto Bot (Telegram)](https://t.me/send?start=IVFDAIEiJCrW)
+[![Donate via T-Bank (RUB)](https://img.shields.io/badge/DONATE-T--BANK-FFDD2D?style=for-the-badge&labelColor=242424&logoColor=black)](https://t.tb.ru/pm_short/3sNBANyqZbJ)
+[![Donate via Crypto Bot (Telegram)](https://img.shields.io/badge/DONATE-CRYPTO%20BOT-229ED9?style=for-the-badge&labelColor=242424&logo=telegram&logoColor=white)](https://t.me/send?start=IVFDAIEiJCrW)
 
 ## Explore EdgeZ
 
