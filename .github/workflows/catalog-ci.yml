@@ -1,0 +1,48 @@
+name: Validate public catalogs
+on:
+  push:
+    paths: ['catalog/**', '.github/workflows/catalog-ci.yml']
+  pull_request:
+    paths: ['catalog/**', '.github/workflows/catalog-ci.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 catalog/validate.py catalog/index.json
+      - name: Check revision and publisher invariants
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if git show "$BASE:catalog/index.json" > /tmp/previous-index.json 2>/dev/null; then
+            python3 catalog/validate.py catalog/index.json /tmp/previous-index.json
+          fi
+          python3 - <<'PYCI'
+          import json, os, subprocess
+          from pathlib import Path
+          raw=Path('catalog/recommendations.json').read_bytes()
+          def pairs(rows):
+              d={}
+              for k,v in rows:
+                  if k in d: raise ValueError('duplicate key')
+                  d[k]=v
+              return d
+          def parse(raw):
+              assert len(raw)<=131072
+              d=json.loads(raw,object_pairs_hook=pairs)
+              assert set(d)=={'format','revision','inspiration','openSource'}
+              assert type(d['format']) is int and d['format']==1
+              assert type(d['revision']) is int and 0<d['revision']<=2147483647
+              assert isinstance(d['inspiration'],list) and 1<=len(d['inspiration'])<=128
+              assert isinstance(d['openSource'],list) and 1<=len(d['openSource'])<=64
+              return d
+          new=parse(raw)
+          old=subprocess.run(['git','show',os.environ['BASE']+':catalog/recommendations.json'],capture_output=True)
+          if old.returncode==0:
+              prior=parse(old.stdout)
+              assert raw==old.stdout or new['revision']>prior['revision']
+          PYCI

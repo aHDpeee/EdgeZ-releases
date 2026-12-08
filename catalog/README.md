@@ -1,5 +1,10 @@
 # EdgeZ plugin directory
 
+Canonical app-readable catalogs: [plugins](index.json) and [recommendations](recommendations.json). The maintained preview packages are now hosted in [EdgeZ-releases](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/plugins-2026.12.08-r2). The old EdgeZ-catalog endpoint remains a frozen compatibility source for older clients. New proposals belong in this repository.
+
+The revision-3 plugin index records an explicit same-owner repository transfer from revision 2: all thirteen package versions, asset names, tag, sizes, SHA-256 and license fields are unchanged; only the publisher repository slug changes. It does not transfer installed grants or saved update sources. The validator continues to reject future unreviewed publisher transfers. Recommendations retain their original revision and exact bytes.
+
+
 Explore the 16 official packages distributed with EdgeZ 0.1.16, and propose independent extensions for future review.
 
 [Download the official bundle](https://github.com/aHDpeee/EdgeZ-releases/releases/download/v0.1.16/EdgeZ-plugins.zip) · [SDK quickstart](../sdk/developing.md) · [Publishing guide](../sdk/publishing.md)

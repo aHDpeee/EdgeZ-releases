@@ -114,3 +114,7 @@ Never upload device data, private settings, signing keys or credentials here.
 ## Community and support
 
 [Contributing and plugin proposals](CONTRIBUTING.md) · [Report a bug or suggest a feature](https://github.com/aHDpeee/EdgeZ-releases/issues/new/choose) · [Discussions](https://github.com/aHDpeee/EdgeZ-releases/discussions) · [Security reporting](SECURITY.md).
+
+## Community directory and recommendations
+
+[Browse plugins](catalog/index.json) · [Recommendations & inspiration](catalog/recommendations.json) · [Plugin submissions](https://github.com/aHDpeee/EdgeZ-releases/issues/new?template=plugin_proposal.yml). This is the single maintained public distribution repository; independent authors host their own releases. Catalog listings do not authorize execution or guarantee safety.

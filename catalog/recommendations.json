@@ -1,0 +1,332 @@
+{
+  "format": 1,
+  "revision": 1,
+  "inspiration": [
+    {
+      "name": "Shortcut Maker",
+      "description": "Android shortcuts and intents",
+      "inspiration": "Flexible shortcut creation and action discovery.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=rk.android.app.shortcutmaker"
+    },
+    {
+      "name": "Keyboard Designer",
+      "description": "Custom keyboard layouts",
+      "inspiration": "Direct visual editing of layouts and controls.",
+      "officialUrl": "https://www.keyboarddesigner.com/"
+    },
+    {
+      "name": "ChatGPT",
+      "description": "AI-assisted work and extensible tools",
+      "inspiration": "Search, conversational actions and tool integrations.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+    },
+    {
+      "name": "Remote Desktop Commander",
+      "description": "Remote MCP access to your computer",
+      "inspiration": "Permission-conscious remote tools and automation workflows.",
+      "officialUrl": "https://desktopcommander.app/mcp/"
+    },
+    {
+      "name": "MacroDroid",
+      "description": "Android automation",
+      "inspiration": "Composable triggers, actions, constraints and Tasker plugin support.",
+      "officialUrl": "https://macrodroid.com/"
+    },
+    {
+      "name": "aShell You",
+      "description": "ADB shell and device commands",
+      "inspiration": "Discoverable system commands and explicit system integration.",
+      "officialUrl": "https://github.com/DP-Hridayan/aShellYou"
+    },
+    {
+      "name": "AyuGram",
+      "description": "Alternative Telegram client",
+      "inspiration": "Python plugins that extend the client without changing its core, plus UI customization.",
+      "officialUrl": "https://docs.ayugram.one/android/"
+    },
+    {
+      "name": "Universal Installer",
+      "description": "Android package manager and split APK installer",
+      "inspiration": "Clear package review, installation workflows and optional privileged integrations.",
+      "officialUrl": "https://f-droid.org/en/packages/app.pwhs.universalinstaller/"
+    },
+    {
+      "name": "Obsidian",
+      "description": "Extensible local-first workspace",
+      "inspiration": "Core and community plugins, a plugin directory, themes and modular settings.",
+      "officialUrl": "https://obsidian.md/help/plugins"
+    },
+    {
+      "name": "Tasker",
+      "description": "Android automation and plugins",
+      "inspiration": "Reusable tasks, profiles, conditions and third-party plugin actions.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm"
+    },
+    {
+      "name": "Niagara Launcher",
+      "description": "Minimal Android launcher",
+      "inspiration": "One-handed alphabetical navigation and compact app lists.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=bitpit.launcher"
+    },
+    {
+      "name": "Web Alert",
+      "description": "Website change monitoring",
+      "inspiration": "Event-driven monitoring, notifications and Tasker integration.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=me.webalert"
+    },
+    {
+      "name": "EdgeY",
+      "description": "Non-root edge gesture controls",
+      "inspiration": "Configurable gesture zones, action menus and overlay tools.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.fan.EdgeY"
+    },
+    {
+      "name": "Niri",
+      "description": "Scrollable-tiling Wayland compositor for Linux",
+      "inspiration": "Horizontal window strips, workspaces, gestures and animated overview.",
+      "officialUrl": "https://github.com/niri-wm/niri"
+    },
+    {
+      "name": "Tegah",
+      "description": "Local-first Telegram export tool by the EdgeZ author; Android, Linux and Windows preview",
+      "inspiration": "Local data ownership, scheduled exports and explicit workflow status.",
+      "officialUrl": "https://github.com/aHDpeee/Tegah-releases"
+    },
+    {
+      "name": "Automate",
+      "description": "Android automation with flowcharts",
+      "inspiration": "Visual composition of triggers, conditions and actions.",
+      "officialUrl": "https://llamalab.com/automate/"
+    },
+    {
+      "name": "PCAPdroid",
+      "description": "No-root Android network monitor",
+      "inspiration": "Transparent per-app diagnostics and explicit capture controls.",
+      "officialUrl": "https://github.com/emanuele-f/PCAPdroid"
+    },
+    {
+      "name": "DiskUsage",
+      "description": "Android storage visualization",
+      "inspiration": "Space-proportional visual navigation and direct inspection; original project points to a maintained fork.",
+      "officialUrl": "https://github.com/IvanVolosyuk/diskusage"
+    },
+    {
+      "name": "F-Droid",
+      "description": "Independent Android app repository",
+      "inspiration": "Discoverable software catalogs and explicit source selection.",
+      "officialUrl": "https://f-droid.org/docs/Get_F-Droid/"
+    },
+    {
+      "name": "Simple Time Tracker",
+      "description": "Activity time tracking",
+      "inspiration": "One-tap activity controls, history and compact statistics.",
+      "officialUrl": "https://github.com/Razeeman/Android-SimpleTimeTracker"
+    },
+    {
+      "name": "Desmos",
+      "description": "Interactive graphing calculator",
+      "inspiration": "Rendered math, live plots and parameter sliders.",
+      "officialUrl": "https://www.desmos.com/calculator"
+    },
+    {
+      "name": "Endel",
+      "description": "Adaptive soundscapes",
+      "inspiration": "Context-aware audio and focus-oriented controls.",
+      "officialUrl": "https://endel.io/"
+    },
+    {
+      "name": "Moon+ Reader",
+      "description": "Customizable ebook reader",
+      "inspiration": "Fine-grained typography, gestures and reading preferences.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.flyersoft.moonreader"
+    },
+    {
+      "name": "NewPipe",
+      "description": "Independent media frontend",
+      "inspiration": "Focused media controls and modular service integration.",
+      "officialUrl": "https://newpipe.net/"
+    },
+    {
+      "name": "Fulguris",
+      "description": "Customizable Android web browser",
+      "inspiration": "Configurable toolbar placement and tab navigation.",
+      "officialUrl": "https://github.com/Slion/Fulguris"
+    },
+    {
+      "name": "EinkBro",
+      "description": "Browser tailored to E-Ink displays",
+      "inspiration": "Readable, device-aware interfaces and deliberate redraws.",
+      "officialUrl": "https://github.com/plateaukao/einkbro"
+    },
+    {
+      "name": "Firefox",
+      "description": "Extensible web browser",
+      "inspiration": "Add-ons and user-controlled browsing tools.",
+      "officialUrl": "https://support.mozilla.org/en-US/kb/install-firefox-your-phone-or-tablet"
+    },
+    {
+      "name": "Syncthing",
+      "description": "Peer-to-peer file synchronization; original Android app discontinued",
+      "inspiration": "Local-first synchronization without central storage; historical Android reference, not a maintained client recommendation.",
+      "officialUrl": "https://github.com/syncthing/syncthing-android"
+    },
+    {
+      "name": "Briar",
+      "description": "Decentralized messaging",
+      "inspiration": "Local-first communication and resilience to connectivity loss.",
+      "officialUrl": "https://briarproject.org/quick-start/"
+    },
+    {
+      "name": "Delta Chat",
+      "description": "Decentralized messaging across mobile and desktop",
+      "inspiration": "Interoperable protocols, multiple profiles and in-chat web apps.",
+      "officialUrl": "https://delta.chat/en/"
+    },
+    {
+      "name": "AnyDesk",
+      "description": "Remote desktop tools; Android ad1 is a control add-on",
+      "inspiration": "Explicit remote-control permission and platform-specific adapters.",
+      "officialUrl": "https://support.anydesk.com/android-control-plugins"
+    },
+    {
+      "name": "Auto Clicker",
+      "description": "Automatic tap tool by True Developers Studio",
+      "inspiration": "Visible overlay controls and user-configured tap sequences.",
+      "officialUrl": "https://play.google.com/store/apps/details?id=com.truedevelopersstudio.automatictap.autoclicker"
+    }
+  ],
+  "openSource": [
+    {
+      "name": "Termux",
+      "description": "Terminal, Linux tools and automation",
+      "packageId": "com.termux",
+      "repo": "termux/termux-app",
+      "iconRevision": "8629e632fcb95da272221be327db653fb24befe9",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "0cd9c4d263ca48c20f7be9e3f844b40430c9c141c1d64c8192d7bf21e9b9719a",
+      "iconRepo": "termux/termux-app",
+      "downloadPage": null
+    },
+    {
+      "name": "Key Mapper",
+      "description": "Remap physical buttons and gestures",
+      "packageId": "io.github.sds100.keymapper",
+      "repo": "keymapperorg/KeyMapper",
+      "iconRevision": "6ebb9c63270de07bf3edd1661bd56f10823325d4",
+      "iconPath": "base/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "92077ce48de685b968be30689b646befc5d738d70f47083d1387f8df0ae579c0",
+      "iconRepo": "keymapperorg/KeyMapper",
+      "downloadPage": null
+    },
+    {
+      "name": "aShell You",
+      "description": "ADB shell and device commands",
+      "packageId": "in.hridayan.ashell",
+      "repo": "DP-Hridayan/aShellYou",
+      "iconRevision": "ba066ddff029b9dc29f34c3fc4d45abea218412a",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "9ba6340e587c5281db492bce5dd8cdb9ac4bef7147a989678681526fe4c48f8c",
+      "iconRepo": "DP-Hridayan/aShellYou",
+      "downloadPage": null
+    },
+    {
+      "name": "Shizuku",
+      "description": "Android system API access via ADB or root; independent of EdgeZ",
+      "packageId": "moe.shizuku.privileged.api",
+      "repo": "RikkaApps/Shizuku",
+      "iconRevision": "b844bc491f1790c72328e1a8e5b2349f8978f0ea",
+      "iconPath": "manager/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "df479780b38ff930bb675125c5ee3fc2f7ee1e1e813692ff5cb29a7e7afab15e",
+      "iconRepo": "RikkaApps/Shizuku",
+      "downloadPage": null
+    },
+    {
+      "name": "Termux:API",
+      "description": "Device APIs for terminal scripts",
+      "packageId": "com.termux.api",
+      "repo": "termux/termux-api",
+      "iconRevision": "8629e632fcb95da272221be327db653fb24befe9",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "0cd9c4d263ca48c20f7be9e3f844b40430c9c141c1d64c8192d7bf21e9b9719a",
+      "iconRepo": "termux/termux-app",
+      "downloadPage": "https://f-droid.org/en/packages/com.termux.api/"
+    },
+    {
+      "name": "Termux:GUI",
+      "description": "Native Android UI for terminal programs",
+      "packageId": "com.termux.gui",
+      "repo": "termux/termux-gui",
+      "iconRevision": "be24a5f34681096a788a6b0559caf833f87bd691",
+      "iconPath": "fastlane/metadata/android/en-US/images/icon.png",
+      "iconSha256": "f145e972703b2dd60a8ba65d6d54d406f6a18b17c28d7b5866c96ffcfbe3e01a",
+      "iconRepo": "termux/termux-gui",
+      "downloadPage": "https://f-droid.org/en/packages/com.termux.gui/"
+    },
+    {
+      "name": "Termux:Styling",
+      "description": "Terminal fonts and color schemes",
+      "packageId": "com.termux.styling",
+      "repo": "termux/termux-styling",
+      "iconRevision": "8629e632fcb95da272221be327db653fb24befe9",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "0cd9c4d263ca48c20f7be9e3f844b40430c9c141c1d64c8192d7bf21e9b9719a",
+      "iconRepo": "termux/termux-app",
+      "downloadPage": "https://f-droid.org/en/packages/com.termux.styling/"
+    },
+    {
+      "name": "Termux:X11",
+      "description": "X server for graphical Linux programs",
+      "packageId": "com.termux.x11",
+      "repo": "termux/termux-x11",
+      "iconRevision": "5ca15cc09237d11f2f9c009ef339f43ca07787b8",
+      "iconPath": "lorie/src/main/res/mipmap-xxhdpi/lorie_ic_launcher.png",
+      "iconSha256": "c2b628426d4b6817984987cbffa6f105e87fd0ac0afbc496219fbe0030f1bb6a",
+      "iconRepo": "termux/termux-x11",
+      "downloadPage": "https://github.com/termux/termux-x11/releases/tag/nightly"
+    },
+    {
+      "name": "Material Files",
+      "description": "File manager with local and network storage",
+      "packageId": "me.zhanghai.android.files",
+      "repo": "zhanghai/MaterialFiles",
+      "iconRevision": "93c333960aa897836ba3f215a19d0cb0de494db1",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/launcher_icon.png",
+      "iconSha256": "4ad9369aec442c64f150fe24206adf3eed7154f79ef2309d3ff6518df4afa2dc",
+      "iconRepo": "zhanghai/MaterialFiles",
+      "downloadPage": null
+    },
+    {
+      "name": "Shelter",
+      "description": "Isolate apps using Android work profiles",
+      "packageId": "net.typeblog.shelter",
+      "repo": "PeterCxy/Shelter",
+      "iconRevision": "0afac87b2dc34e58652d6bb3cebb61b1baaf1b98",
+      "iconPath": "app/src/main/res/mipmap-xxhdpi/ic_launcher_egg.png",
+      "iconSha256": "966480c291116007ed2074c36055d7d8a79ba702f319a28b0ebcd4a7dc7b65e7",
+      "iconRepo": "PeterCxy/Shelter",
+      "downloadPage": "https://f-droid.org/en/packages/net.typeblog.shelter/"
+    },
+    {
+      "name": "FUTO Keyboard",
+      "description": "Customizable keyboard and local input",
+      "packageId": "org.futo.inputmethod.latin.playstore",
+      "repo": "futo-org/android-keyboard",
+      "iconRevision": "e9f169b2b9cb613572224c62608de280b47c55d2",
+      "iconPath": "java/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconSha256": "0be13081c8575309a713318cab9004ebdf7977b38e49f9ec2b2813f6df00ddc8",
+      "iconRepo": "futo-org/android-keyboard",
+      "downloadPage": "https://keyboard.futo.org/"
+    },
+    {
+      "name": "Better Open With",
+      "description": "Custom app chooser; no longer actively developed",
+      "packageId": "com.aboutmycode.betteropenwith",
+      "repo": "Giorgi/BetterOpenWith",
+      "iconRevision": "6a9ef8e608b8952be876c259765323e850046278",
+      "iconPath": "app/src/main/res/drawable-xxhdpi/ic_launcher.png",
+      "iconSha256": "1699c1328cd0e13fcf422cd8f70fc79e1ac57885061cb0dcaf9ca96d9ea43342",
+      "iconRepo": "Giorgi/BetterOpenWith",
+      "downloadPage": "https://play.google.com/store/apps/details?id=com.aboutmycode.betteropenwith"
+    }
+  ]
+}
