@@ -12,7 +12,7 @@ See [fixture](examples/hello.js) and [package format](packages.md).
 
 P31b: [System information reference](system-info.md) and [monitor example](examples/system-monitor.js); each topic explicitly granted, no ambient private data or idle listeners.
 
-P32a: [package format and local installation](packages.md), [manifest example](examples/manifest.json). Packages are installed inactive; P32b1 adds separate digest-bound approval and KDL activation, dependency readiness and command dispatch. P32b2 adds [live developer refresh and failed-activation rollback](packages.md) with separate review and bounded trial. 
+P32a: [package format and local installation](packages.md), [manifest example](examples/manifest.json). Packages are installed inactive; P32b1 adds separate digest-bound approval and KDL activation, dependency readiness and command dispatch. P32b2 adds [live developer refresh and failed-activation rollback](packages.md) with separate review and bounded trial.
 
 P33: [CLI quickstart and tooling](developing.md), [manifest schema](manifest.schema.json), [restricted host policy](policy.json). Host CI is configured to cross-check CLI and Android validation. This public preview provides the CLI and developer documentation.
 
