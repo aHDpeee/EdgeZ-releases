@@ -15,3 +15,7 @@ The latest published engine and matching SDK are development previews, not certi
 Obtain the APK from the official release page, verify published checksums, and update without uninstalling an existing matching-signature installation. Review each plugin's requested access and approve only what it needs. Keep native navigation and recovery options available. Revoke permissions or disable a plugin if necessary.
 
 Checksum validation is not a substitute for publisher trust, code review, or a full security audit. Android/OEM limitations and physical device acceptance remain relevant.
+
+## Published APK scan
+
+[EdgeZ v0.1.16 VirusTotal report](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection) — 0/65 detections in the report supplied on 2026-12-08. Two engines timed out and six could not process the file type. The SHA-256 matches the published release asset: `8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5`. This scan does not establish that the APK is free of vulnerabilities or malicious behavior. New APKs require separate verification.

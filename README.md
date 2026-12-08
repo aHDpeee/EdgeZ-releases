@@ -14,8 +14,17 @@
 [![Downloads](https://img.shields.io/github/downloads/aHDpeee/EdgeZ-releases/v0.1.16/EdgeZ.apk?label=v0.1.16%20APK%20downloads)](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/v0.1.16)
 ![Engine source](https://img.shields.io/badge/engine-closed--source-555555)
 [![SDK CI](https://github.com/aHDpeee/EdgeZ-releases/actions/workflows/sdk-ci.yml/badge.svg)](https://github.com/aHDpeee/EdgeZ-releases/actions/workflows/sdk-ci.yml)
+[![VirusTotal v0.1.16 — 0/65 detections](https://img.shields.io/badge/VirusTotal%20v0.1.16-0%2F65%20detections-brightgreen)](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection)
 
 Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install as an update over the existing app; do not uninstall to update. Android may require approval for sideloading.
+
+## APK verification
+
+**EdgeZ v0.1.16:** [VirusTotal report](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection) — 0/65 detections in the report supplied on 2026-12-08. Two engines timed out and six could not process the file type. This is a version-specific scan snapshot, not a guarantee of safety.
+
+SHA-256: `8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5`
+
+[Release checksums](https://github.com/aHDpeee/EdgeZ-releases/releases/download/v0.1.16/SHA256SUMS). Verify the APK against its published checksum before installation.
 
 ## Support development
 
