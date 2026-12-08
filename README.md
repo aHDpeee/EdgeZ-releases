@@ -4,6 +4,12 @@ APK and official plugin packages for the EdgeZ Android gesture and shell engine.
 
 Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install as an update over the existing app; do not uninstall to update. Android may require approval for sideloading.
 
+## Support development
+
+Voluntary donations help support EdgeZ development and testing. Donations do not unlock features or grant special access.
+
+[T-Bank (RUB)](https://t.tb.ru/pm_short/3sNBANyqZbJ) · [Crypto Bot (Telegram)](https://t.me/send?start=IVFDAIEiJCrW)
+
 ## Explore EdgeZ
 
 A modular Android interaction environment. Search, gestures, keyboard shortcuts, configurable controls and virtual workspaces work through a shared plugin engine.
