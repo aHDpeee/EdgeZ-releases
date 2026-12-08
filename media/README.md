@@ -17,4 +17,6 @@ Real device captures from EdgeZ 0.1.16 (Xiaomi, custom appearance). Screenshots 
 
 ## Promotional illustrations
 
-AI-generated concepts, not screenshots: [Spotlight](posters/spotlight.png) · [Gestures](posters/gestures.png) · [Modular plugins](posters/plugins.png).
+English AI-generated concepts, not screenshots: [Spotlight and modular plugins](posters/spotlight-plugins.png) · [Gestures](posters/gestures.png) · [EdgeZ overview](posters/overview.png).
+
+[Social preview banner with actual device captures](social-preview.png).

@@ -20,12 +20,13 @@ A modular Android interaction environment. Search, gestures, keyboard shortcuts,
 ### Promotional illustrations
 
 <p align="center">
-  <a href="media/posters/spotlight.png"><img src="media/posters/spotlight.png" alt="Spotlight concept poster" width="31%"></a>
-  <a href="media/posters/gestures.png"><img src="media/posters/gestures.png" alt="Gestures concept poster" width="31%"></a>
-  <a href="media/posters/plugins.png"><img src="media/posters/plugins.png" alt="Modular plugins concept poster" width="31%"></a>
+  <a href="media/posters/spotlight-plugins.png"><img src="media/posters/spotlight-plugins.png" alt="Spotlight and modular plugins concept illustration" width="64%"></a>
+  <a href="media/posters/gestures.png"><img src="media/posters/gestures.png" alt="Gestures concept illustration" width="32%"></a>
 </p>
 
-*Promotional concept illustrations (AI-generated), not actual UI captures. See the real interface below.*
+[Full EdgeZ promotional overview](media/posters/overview.png).
+
+*English promotional concepts (AI-generated), not actual UI captures. See the real interface below.*
 
 ### Real device screenshots
 
