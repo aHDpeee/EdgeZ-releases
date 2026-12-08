@@ -14,7 +14,7 @@ This is a directional roadmap, not a promise of delivery dates. Track changes in
 
 ## Next: stability and device acceptance
 
-- Measure Home cold/warm opening and scrolling latency on real devices.
+- Measure Home cold/warm opening and scrolling latency on real devices using the [Home performance acceptance protocol](docs/testing/home-performance.md).
 - Verify navigation recovery, Spotlight input, gestures, and update/configuration retention.
 - Expand Android/OEM compatibility checks.
 - Add a privacy-safe Audio Visualizer and Home screenshot gallery and short demos.
