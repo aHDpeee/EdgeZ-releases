@@ -1,0 +1,50 @@
+name: SDK CI
+
+on:
+  push:
+    paths:
+      - 'sdk/**'
+      - '.github/workflows/sdk-ci.yml'
+  pull_request:
+    paths:
+      - 'sdk/**'
+      - '.github/workflows/sdk-ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sdk-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  standalone-sdk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12']
+        node: ['22']
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Install pinned compiler
+        run: npm ci --ignore-scripts --prefix sdk/tooling
+      - name: Run standalone SDK tests
+        run: python3 -m unittest discover -s sdk/tests -v
+      - name: Generate contract cases
+        run: python3 sdk/tests/fixtures.py "$RUNNER_TEMP/edgez-cases"
+      - name: Package and validate a sample
+        run: |
+          python3 sdk/edgez.py create "$RUNNER_TEMP/example" --id plugin-ci-example --template panel
+          python3 sdk/edgez.py package "$RUNNER_TEMP/example" --out "$RUNNER_TEMP/example.edgez"
+          python3 sdk/edgez.py validate "$RUNNER_TEMP/example.edgez"
