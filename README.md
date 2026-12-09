@@ -4,6 +4,8 @@
 
 **A modular Android desktop environment for your own interaction workflow.** Search, gesture bindings, virtual workspaces and optional JavaScript/TypeScript plugins — without root.
 
+Have an idea for a tool or shortcut? [Build your own EdgeZ plugin with a coding assistant](sdk/agents.md).
+
 [![Download Android APK](https://img.shields.io/badge/Download-APK-FF7028?style=for-the-badge&logo=android&logoColor=white)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
 [![Developer SDK](https://img.shields.io/badge/Developer-SDK-232323?style=for-the-badge)](sdk/README.md)
 [![Website](https://img.shields.io/badge/EdgeZ-Website-555555?style=for-the-badge)](https://ahdpeee.github.io/EdgeZ-releases/)
@@ -81,29 +83,25 @@ Turn your screen edges into a live, customizable audio spectrum. Choose playback
 
 [Full screenshot gallery](media/README.md). Niri shows virtual workspaces, not privileged Android task management.
 
+## Build your own plugins
+
+**Turn your own idea into an EdgeZ plugin, by hand or with an AI coding assistant (vibe coding).** For example, ask it to build a floating panel with a button that changes a message. Test your plugin locally even if you never publish it.
+
+[Build a plugin with an AI coding assistant](sdk/agents.md) · [Developer SDK](sdk/README.md) · [Download standalone SDK](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/sdk-v0.1.16-r2)
+
+From this public repository, use Python 3.10+ and Node.js 20+. No Gradle or Android SDK is needed for an ordinary script plugin:
+
+```sh
+python3 sdk/edgez.py create my-panel --id plugin-my-panel --template panel
+python3 sdk/edgez.py package my-panel --out my-panel.edgez
+python3 sdk/edgez.py validate my-panel.edgez
+```
+
+On Android, use **Plugins → Add plugins → Import ZIP**, review the exact requested access, enable the plugin and open its panel. Test runtime behavior on your phone before sharing. The [MIT-licensed SDK](sdk/LICENSE) includes templates, a CLI and API references; see [license scope](sdk/NOTICE.md). Coding agents can start with [AGENTS.md](AGENTS.md) or [llms.txt](llms.txt).
+
 ## Plugin directory
 
 [Explore the 16 official plugins and propose your own](catalog/README.md). The web directory is informational; importing and approving packages remain explicit actions in EdgeZ.
-
-## Build your own plugins
-
-**Your ideas, your plugins.** EdgeZ is designed to make small custom extensions easy to create — by hand or with an AI coding assistant (vibe coding).
-
-- Write a plugin in JavaScript or TypeScript using the EdgeZ SDK.
-- Define actions, settings, panels and supported Android interactions through the shared API.
-- Package it as a `.edgez` file and import it into the app. No rebuilding the engine or Android SDK required for ordinary script plugins.
-- Test locally, review the exact requested permissions, and share your plugin through GitHub Releases if you wish.
-
-**[Developer SDK and documentation — public preview](sdk/README.md)** · [Quickstart](sdk/developing.md) · [Download SDK](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/sdk-v0.1.16-r2).
-
-The SDK includes starter templates, a CLI for packaging and validation, TypeScript definitions, examples, and API guides. Create a minimal panel with Python 3.10+ and Node.js 20+ (no Gradle or Android SDK):
-
-```sh
-python3 edgez.py create my-panel --id plugin-my-panel --template panel
-python3 edgez.py package my-panel --out my-panel.edgez
-```
-
-Run these commands from the extracted SDK directory. Import the resulting package in **Plugins → Add plugins → Import ZIP**, review its permissions, enable it, and open its panel. AI-generated code still needs testing and permission review. The engine remains closed-source. The SDK is [MIT-licensed](sdk/LICENSE); the license does not cover the engine or official plugin packages. See [distribution notice](sdk/NOTICE.md).
 
 EdgeZ checks this repository when its settings app is opened. The APK signature must match the installed app. Official plugin code is bundled in the signed APK; existing plugin configuration and previously approved permissions are retained, and new permissions are not granted automatically.
 

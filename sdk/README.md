@@ -4,7 +4,7 @@
 
 The SDK is open source under MIT. This license does not apply to the closed-source Android engine or its APK.
 
-**Start here:** [Android access, permissions, actions and dependencies](android-access.md) · [Plugin interfaces](interfaces.md) · [CSS snippets and appearance](appearance.md) · [Publishing and proposing plugins](publishing.md).
+**Start here:** [Build a plugin with a coding agent](agents.md) · [Android access, permissions, actions and dependencies](android-access.md) · [Plugin interfaces](interfaces.md) · [CSS snippets and appearance](appearance.md) · [Publishing and proposing plugins](publishing.md).
 
 The host is a local-first Android kernel; plugins are optional, scoped extensions. Start with [developer quickstart](developing.md), [types](types/edgez.d.ts), and [manifest schema](manifest.schema.json). This reference describes SDK ABI v1 as shipped with EdgeZ 0.1.16; see [distribution status](NOTICE.md). Examples are not automatically activated. [Publishing](publishing.md) describes the existing GitHub import path. The historical P-numbered notes below document successive SDK slices; later additions supersede earlier limitations. See the current feature flags and types, and distinguish implemented primitives from physical device acceptance.
 

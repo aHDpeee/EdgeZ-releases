@@ -1,0 +1,26 @@
+# EdgeZ
+
+> EdgeZ is an Android interaction environment with a public SDK for authoring
+> personal JavaScript or TypeScript plugins. The Android engine is distributed
+> as an APK; its source and private release tooling are not in this repository.
+
+## Start here
+
+- [Build a plugin with a coding agent](sdk/agents.md): brief, starter prompt,
+  command-line workflow and Android acceptance steps.
+- [Repository instructions for coding agents](AGENTS.md): public scope,
+  permission boundaries and verification.
+- [EdgeZ overview](README.md): product, downloads and build-your-own entry point.
+
+## SDK references
+
+- [Developer quickstart](sdk/developing.md): templates, CLI, project layout and
+  local refresh.
+- [SDK ABI v1 reference](sdk/README.md): host contract and feature flags.
+- [TypeScript declarations](sdk/types/edgez.d.ts): available methods and types.
+- [Manifest schema](sdk/manifest.schema.json): package and manifest fields.
+- [Package format](sdk/packages.md): archive, installation and review.
+- [Plugin interfaces](sdk/interfaces.md): presentation, panel and settings APIs.
+- [Android access](sdk/android-access.md): capabilities, commands and approval.
+- [Publishing](sdk/publishing.md): independent distribution via GitHub Releases.
+- [SDK license scope](sdk/NOTICE.md): covered materials and exclusions.
