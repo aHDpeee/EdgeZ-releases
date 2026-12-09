@@ -11,28 +11,28 @@ Explore the 18 official packages distributed in the EdgeZ 0.1.29 bundle, and pro
 
 ## Official packages
 
-Versions and hashes below match the separate 0.1.29 archive. The app-readable catalog above is a distinct update channel. A blank release stage does not mean stable. Individual package digests are recorded in [official.json](official.json).
+Versions and hashes below match the separate 0.1.29 archive. The app-readable catalog above is a distinct update channel. A blank release stage does not mean stable. Individual package digests are recorded in [official.json](official.json). Open a plugin name for first-use steps and what access it needs.
 
 | Plugin | Version | Stage | Description |
 |---|---|---|---|
-| Advanced Calculator | 0.1.2 | — | Offline scientific calculator and single-variable graph panel. |
-| Alphabet Home | 0.1.21 | — | Alphabetical home screen with dual-sided continuous letter selection and groups. |
-| Audio Visualizer | 0.2.6 | — | Adaptive mirrored spectrum from playback or microphone. |
-| Automate Bridge | 0.1.3 | Beta | Named, explicitly configured outbound Automate flows and broadcasts. |
-| Extended Brightness | 0.1.5 | — | Script-owned nonlinear display response and bounded color veil. |
-| Floating camera | 0.1.2 | — | Rounded square camera preview, swipe camera selection, rotary shader cycling and tap-to-save filtered photos. |
-| Focus Mode | 0.2.6 | — | Timed fullscreen focus session with configurable rotary action selector. |
-| Gestures | 0.7.9 | — | Experimental script-owned edge gestures using the shared SDK. |
-| Glowing [Demo] | 0.1.0 | — | Experimental glow on a private EdgeZ demo canvas; no display capture. |
-| Hotkeys | 0.1.4 | Beta | Independent physical keyboard shortcuts, default remaps and sequences. |
-| Interaction Mode | 0.2.2 | Beta | One-shot real screen inspection with laser, pinch, pan and rotary shader selection. |
-| Niri Workspaces | 0.3.17 | — | Virtual horizontal app strips and dynamic workspaces, direct navigation and workspace picker. |
-| Notifications | 0.1.6 | Beta | Active Android notifications, local text filtering, tap to open and hold to dismiss. |
-| Quick Settings | 0.1.11 | Beta | Rounded stateful control center with direct supported toggles, separate tap/hold targets, sliders and explicit system fallbacks. |
-| Screen Shaders | 0.3.6 | Alpha | Script-owned effect chains for explicitly consented real screen pixels. |
-| Spotlight | 0.4.37 | — | Search apps and reviewed commands across EdgeZ plugins; typed argument entry and explicit command execution. |
-| Spotlight · Obsidian | 0.1.1 | — | Optional URI command provider for opening, searching and creating Obsidian notes in configured vaults. |
-| Status Bar | 0.1.10 | Beta | Multi-row status HUD with 113 individually selectable Android information fields and adjustable camera/island exclusion. |
+| [Advanced Calculator](plugins/plugin-spotlight-calculator.md) | 0.1.2 | — | Offline scientific calculator and single-variable graph panel. |
+| [Alphabet Home](plugins/plugin-launcher.md) | 0.1.21 | — | Alphabetical home screen with dual-sided continuous letter selection and groups. |
+| [Audio Visualizer](plugins/plugin-audio-visualizer.md) | 0.2.6 | — | Adaptive mirrored spectrum from playback or microphone. |
+| [Automate Bridge](plugins/plugin-automate.md) | 0.1.3 | Beta | Named, explicitly configured outbound Automate flows and broadcasts. |
+| [Extended Brightness](plugins/plugin-brightness.md) | 0.1.5 | — | Script-owned nonlinear display response and bounded color veil. |
+| [Floating camera](plugins/plugin-floating-camera.md) | 0.1.2 | — | Rounded square camera preview, swipe camera selection, rotary shader cycling and tap-to-save filtered photos. |
+| [Focus Mode](plugins/plugin-focus.md) | 0.2.6 | — | Timed fullscreen focus session with configurable rotary action selector. |
+| [Gestures](plugins/plugin-gestures.md) | 0.7.9 | — | Experimental script-owned edge gestures using the shared SDK. |
+| [Glowing [Demo]](plugins/plugin-glowing.md) | 0.1.0 | — | Experimental glow on a private EdgeZ demo canvas; no display capture. |
+| [Hotkeys](plugins/plugin-hotkeys.md) | 0.1.4 | Beta | Independent physical keyboard shortcuts, default remaps and sequences. |
+| [Interaction Mode](plugins/plugin-interaction.md) | 0.2.2 | Beta | One-shot real screen inspection with laser, pinch, pan and rotary shader selection. |
+| [Niri Workspaces](plugins/plugin-niri.md) | 0.3.17 | — | Virtual horizontal app strips and dynamic workspaces, direct navigation and workspace picker. |
+| [Notifications](plugins/plugin-notifications.md) | 0.1.6 | Beta | Active Android notifications, local text filtering, tap to open and hold to dismiss. |
+| [Quick Settings](plugins/plugin-quick-settings.md) | 0.1.11 | Beta | Rounded stateful control center with direct supported toggles, separate tap/hold targets, sliders and explicit system fallbacks. |
+| [Screen Shaders](plugins/plugin-shaders.md) | 0.3.6 | Alpha | Script-owned effect chains for explicitly consented real screen pixels. |
+| [Spotlight](plugins/plugin-spotlight.md) | 0.4.37 | — | Search apps and reviewed commands across EdgeZ plugins; typed argument entry and explicit command execution. |
+| [Spotlight · Obsidian](plugins/plugin-spotlight-obsidian.md) | 0.1.1 | — | Optional URI command provider for opening, searching and creating Obsidian notes in configured vaults. |
+| [Status Bar](plugins/plugin-status-bar.md) | 0.1.10 | Beta | Multi-row status HUD with 113 individually selectable Android information fields and adjustable camera/island exclusion. |
 
 
 ## Independent community plugins
