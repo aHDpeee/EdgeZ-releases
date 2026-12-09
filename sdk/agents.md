@@ -76,3 +76,12 @@ see [Package format](packages.md) and [Developer refresh](developing.md#develope
 | Panels, settings and styling | [Interfaces](interfaces.md), [Appearance](appearance.md), [Panel template](templates/panel.js) |
 | Android data and other providers | [Android access](android-access.md), [System information](system-info.md), [URI routing](uri.md) |
 | Sharing and licensing | [Publishing](publishing.md), [SDK license](LICENSE), [Distribution notice](NOTICE.md) |
+
+## Show your plugin in Discovery
+
+EdgeZ 0.1.29 and later can display the `README.md` included in your `.edgez` package. Start with what the user can do, one testable first-use example, then permissions and limits. Write Markdown headings, short paragraphs and lists; do not rely on HTML or scripts.
+
+- For an image, put a PNG, JPEG or WebP under `assets/` and add a standalone line like `![Result after changing A](assets/graph.png)`. Keep each image at most 1 MiB, at most 1600 px per side and at most one megapixel in total. Remote images are not loaded.
+- For a video, put a standalone named link to the public example, using a standard YouTube watch or short URL, or a Vimeo video URL. EdgeZ asks before opening it externally and does not autoplay it.
+- Re-run the SDK packaging and validation commands after changes. For a published update, use a new version and follow the catalog review process: even README-only changes alter the package digest.
+- Use only material you can redistribute; credit its source and license where required. Do not include real account or notification data in examples.
