@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "engineVersion": "0.1.16",
+  "engineVersion": "0.1.29",
   "purpose": "Informational web directory, not an engine update feed",
   "bundle": {
-    "url": "https://github.com/aHDpeee/EdgeZ-releases/releases/download/v0.1.16/EdgeZ-plugins.zip",
-    "sha256": "2e98207ed5b7f0d7185b6e708108b1a03b739900a62ad2cc306158d6f48c2e3e"
+    "url": "https://github.com/aHDpeee/EdgeZ-releases/releases/download/v0.1.29/EdgeZ-plugins.zip",
+    "sha256": "d32f644ac7dd4702422eac69888a08e1e3fe92a5f3a9eaeccdae118aa704b6f8"
   },
   "plugins": [
     {
       "id": "plugin-audio-visualizer",
       "name": "Audio Visualizer",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "description": "Adaptive mirrored spectrum from playback or microphone.",
       "license": "UNLICENSED",
       "archive": "plugin-audio-visualizer.edgez",
-      "sha256": "cbe0739175f2410f89079ae08a72e99606b845be6058a71e6b777c05bd5ec84f",
-      "bytes": 16174
+      "sha256": "bbf92c136471c740a45304341c9318dfb0da8d2e2a821918fd103feb936d1471",
+      "bytes": 16409
     },
     {
       "id": "plugin-automate",
@@ -25,17 +25,18 @@
       "license": "UNLICENSED",
       "archive": "plugin-automate.edgez",
       "sha256": "96aa3b8e6d0b753a4c777a20cabdcc0560300b657fac0f3c2bc1fef003bfc755",
-      "bytes": 6576
+      "bytes": 6576,
+      "releaseStage": "beta"
     },
     {
       "id": "plugin-brightness",
       "name": "Extended Brightness",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "description": "Script-owned nonlinear display response and bounded color veil.",
       "license": "UNLICENSED",
       "archive": "plugin-brightness.edgez",
-      "sha256": "072fee8ef18145136e43cb581796ab293e09e5ca27d276054a613d0c287070b4",
-      "bytes": 9154
+      "sha256": "b7f5a5c804e9a6491bc6e28dfc0fbea83376019f45370c15a8310ccb68b1fb13",
+      "bytes": 9928
     },
     {
       "id": "plugin-floating-camera",
@@ -54,18 +55,28 @@
       "description": "Timed fullscreen focus session with configurable rotary action selector.",
       "license": "UNLICENSED",
       "archive": "plugin-focus.edgez",
-      "sha256": "354e0dfa96fa8e2cac608c6366484af1bc184b1117e0cb079c8a68421332001a",
-      "bytes": 30930
+      "sha256": "1395bb447d2bf26c3a43a17417cd10dd1229ebd749b61afadb4f77f44730df34",
+      "bytes": 30998
     },
     {
       "id": "plugin-gestures",
       "name": "Gestures",
-      "version": "0.7.8",
+      "version": "0.7.9",
       "description": "Experimental script-owned edge gestures using the shared SDK.",
       "license": "UNLICENSED",
       "archive": "plugin-gestures.edgez",
-      "sha256": "01eb4db488ae887dce6e902a08acf15adb994a0081fdc78cc30898e05b439ab7",
-      "bytes": 59270
+      "sha256": "f6d9320dbac4f4abf29ac7b469127ba69adf84273a4e43429881dc90a12e3236",
+      "bytes": 59369
+    },
+    {
+      "id": "plugin-glowing",
+      "name": "Glowing [Demo]",
+      "version": "0.1.0",
+      "description": "Experimental glow on a private EdgeZ demo canvas; no display capture.",
+      "license": "UNLICENSED",
+      "archive": "plugin-glowing.edgez",
+      "sha256": "91e33335a3f48310a6b3bbb869fc20ae32bb837514602339efd591309f7294a0",
+      "bytes": 4175
     },
     {
       "id": "plugin-hotkeys",
@@ -74,8 +85,9 @@
       "description": "Independent physical keyboard shortcuts, default remaps and sequences.",
       "license": "UNLICENSED",
       "archive": "plugin-hotkeys.edgez",
-      "sha256": "614aa6a5afad471b0cdbae3e4fdcfa7cce7a96a6b4282be2c9507317b175ae64",
-      "bytes": 21623
+      "sha256": "93802ddfeec62b5be2025da1bf5c5094e3b3da82b300cbf875984d66c6af6175",
+      "bytes": 21691,
+      "releaseStage": "beta"
     },
     {
       "id": "plugin-interaction",
@@ -85,27 +97,28 @@
       "license": "UNLICENSED",
       "archive": "plugin-interaction.edgez",
       "sha256": "1a8b11b2272eea4424e38e8111be60603d5093098565472a5306fea957d88518",
-      "bytes": 7858
+      "bytes": 7858,
+      "releaseStage": "beta"
     },
     {
       "id": "plugin-launcher",
       "name": "Alphabet Home",
-      "version": "0.1.16",
+      "version": "0.1.21",
       "description": "Alphabetical home screen with dual-sided continuous letter selection and groups.",
       "license": "UNLICENSED",
       "archive": "plugin-launcher.edgez",
-      "sha256": "9c7a23c51475364f7001938bcc089235e8e9f8ac77b899d2bd63adc586b993da",
-      "bytes": 46289
+      "sha256": "7b0e89a5eac8a7bb13193f64527547d2e09ce30a81e0cffe6a852b169a9a2e14",
+      "bytes": 56223
     },
     {
       "id": "plugin-niri",
       "name": "Niri Workspaces",
-      "version": "0.3.15",
+      "version": "0.3.17",
       "description": "Virtual horizontal app strips and dynamic workspaces, direct navigation and workspace picker.",
       "license": "UNLICENSED",
       "archive": "plugin-niri.edgez",
-      "sha256": "d58b45cf3b3161e62f98e2dac474fd0ecab75d2899099726fa8764e3af04fcc0",
-      "bytes": 40062
+      "sha256": "10a05bfde12a470f4cd694e8f7cd6d6f0f0dc7ddcf9121ce5c5304dfc38c19eb",
+      "bytes": 43413
     },
     {
       "id": "plugin-notifications",
@@ -115,17 +128,19 @@
       "license": "UNLICENSED",
       "archive": "plugin-notifications.edgez",
       "sha256": "d34727bbd4cd3e40ecd3f88519f82db6a6cdd19a70e9c6f8c4315be3ff887574",
-      "bytes": 16472
+      "bytes": 16472,
+      "releaseStage": "beta"
     },
     {
       "id": "plugin-quick-settings",
       "name": "Quick Settings",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "description": "Rounded stateful control center with direct supported toggles, separate tap/hold targets, sliders and explicit system fallbacks.",
       "license": "UNLICENSED",
       "archive": "plugin-quick-settings.edgez",
-      "sha256": "24c06300cbcd9435c3d01bd888683104f5b87d5fd381b3df18a9e202ea4bd96e",
-      "bytes": 48341
+      "sha256": "66e5bef3d9740d58a11fe1e46d34713548e302ecc6a1f67215792ea06ac31f0a",
+      "bytes": 49367,
+      "releaseStage": "beta"
     },
     {
       "id": "plugin-shaders",
@@ -135,7 +150,18 @@
       "license": "UNLICENSED",
       "archive": "plugin-shaders.edgez",
       "sha256": "7b776f8abbd204a735021313a82a07ebdada18017527e254ca30e6a8dd7808b5",
-      "bytes": 16492
+      "bytes": 16492,
+      "releaseStage": "alpha"
+    },
+    {
+      "id": "plugin-spotlight-calculator",
+      "name": "Advanced Calculator",
+      "version": "0.1.2",
+      "description": "Offline scientific calculator and single-variable graph panel.",
+      "license": "UNLICENSED",
+      "archive": "plugin-spotlight-calculator.edgez",
+      "sha256": "cbb8088434e628faa8862ddf359109175b8badabc8b4712eadf09e9b58670323",
+      "bytes": 23787
     },
     {
       "id": "plugin-spotlight-obsidian",
@@ -150,22 +176,23 @@
     {
       "id": "plugin-spotlight",
       "name": "Spotlight",
-      "version": "0.4.33",
+      "version": "0.4.37",
       "description": "Search apps and reviewed commands across EdgeZ plugins; typed argument entry and explicit command execution.",
       "license": "UNLICENSED",
       "archive": "plugin-spotlight.edgez",
-      "sha256": "1a2deafe56401cd0d01237c6dd09132b603b4765d371bb926a5e72cb1b5e05f4",
-      "bytes": 96228
+      "sha256": "aac28afa2b891da7771f0b144a95e0803c4aca4eb68c0cd49cda017c9f3b019a",
+      "bytes": 101783
     },
     {
       "id": "plugin-status-bar",
       "name": "Status Bar",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "description": "Multi-row status HUD with 113 individually selectable Android information fields and adjustable camera/island exclusion.",
       "license": "UNLICENSED",
       "archive": "plugin-status-bar.edgez",
-      "sha256": "efe0ca2bffc632f198737fb9ca20a36384d946af4e37757d8569e3943dd5b77f",
-      "bytes": 94771
+      "sha256": "21dbc66da8d15783e15d0125b257bdd54b15be3d19d2e939f32920a911538f8c",
+      "bytes": 94904,
+      "releaseStage": "beta"
     }
   ]
 }

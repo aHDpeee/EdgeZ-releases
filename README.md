@@ -11,17 +11,19 @@
 [![Engine release](https://img.shields.io/github/v/release/aHDpeee/EdgeZ-releases?label=engine)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
 ![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84)
 ![No root](https://img.shields.io/badge/root-not%20required-blue)
-[![Downloads](https://img.shields.io/github/downloads/aHDpeee/EdgeZ-releases/v0.1.16/EdgeZ.apk?label=v0.1.16%20APK%20downloads)](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/v0.1.16)
+[![Downloads](https://img.shields.io/github/downloads/aHDpeee/EdgeZ-releases/v0.1.29/EdgeZ.apk?label=v0.1.29%20APK%20downloads)](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/v0.1.29)
 ![Engine source](https://img.shields.io/badge/engine-closed--source-555555)
 [![SDK license: MIT](https://img.shields.io/badge/SDK%20license-MIT-blue)](sdk/LICENSE)
 [![SDK CI](https://github.com/aHDpeee/EdgeZ-releases/actions/workflows/sdk-ci.yml/badge.svg)](https://github.com/aHDpeee/EdgeZ-releases/actions/workflows/sdk-ci.yml)
-[![Latest APK VirusTotal report](media/virustotal.svg)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
+[![Latest APK scan status](media/virustotal.svg)](https://github.com/aHDpeee/EdgeZ-releases/releases/latest)
 
-Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install as an update over the existing app; do not uninstall to update. Android may require approval for sideloading.
+Download the latest signed preview from [Releases](https://github.com/aHDpeee/EdgeZ-releases/releases/latest). Install over an existing **release-key** build (including local 0.1.27 or 0.1.28) to keep its data. Android may require approval for sideloading.
+
+**Coming from public 0.1.16?** It was debug-signed, so Android cannot update it in place with the new release-key APK. See the [backup and migration steps](https://github.com/aHDpeee/EdgeZ-releases/releases/tag/v0.1.29#install-or-update) before removing anything. Do not remove a working installation until you have a verified external export.
 
 ## APK verification
 
-[Latest release scan report](https://github.com/aHDpeee/EdgeZ-releases/releases/latest/download/virustotal-report.json) · [Latest release checksums](https://github.com/aHDpeee/EdgeZ-releases/releases/latest/download/SHA256SUMS). The badge is refreshed automatically on publication, includes the engine version, and indicates an unverified release if the report is missing or invalid.
+[Latest release checksums](https://github.com/aHDpeee/EdgeZ-releases/releases/latest/download/SHA256SUMS). If a release has a VirusTotal report, it is listed with that release's assets. A scan only applies to the exact APK checked.
 
 **EdgeZ v0.1.16:** [VirusTotal report](https://www.virustotal.com/gui/file/8be2d4f9213bd36cec727f4fce41432fc096d395976618c1dd51676165152eb5/detection) — 0/65 detections, independently retrieved through the VirusTotal API (analysis 2026-12-08 12:15 UTC). Two engines timed out and six could not process the file type. This is a version-specific scan snapshot, not a guarantee of safety.
 
@@ -40,6 +42,8 @@ Voluntary donations help support EdgeZ development and testing. Donations do not
 
 A modular Android interaction environment. Search, gestures, keyboard shortcuts, configurable controls and virtual workspaces work through a shared plugin engine.
 
+On Android 15 and later, Home can show launchable apps from a visible, active Android Work Profile. A briefcase distinguishes the work copy from the personal one. EdgeZ does not gain access to work app data.
+
 ### Promotional illustrations
 
 <p align="center">
@@ -53,7 +57,7 @@ A modular Android interaction environment. Search, gestures, keyboard shortcuts,
 
 ### Real device screenshots
 
-Actual EdgeZ 0.1.16 screenshots, with the custom appearance and privacy crops. Click any preview for the full capture.
+Real Xiaomi captures. The illustrated settings home is a development capture of the new gallery; the other screenshots show earlier EdgeZ versions. See the [gallery and artwork credits](media/README.md).
 
 | Spotlight | Gestures |
 |---|---|
