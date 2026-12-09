@@ -69,7 +69,7 @@ Actual EdgeZ 0.1.16 screenshots, with the custom appearance and privacy crops. C
 
 | Niri Workspaces | Settings |
 |---|---|
-| <a href="media/screenshots/niri.png"><img src="media/screenshots/niri.png" alt="Niri Workspaces" width="310"></a> | <a href="media/screenshots/settings.png"><img src="media/screenshots/settings.png" alt="Settings" width="310"></a> |
+| <a href="media/screenshots/niri.png"><img src="media/screenshots/niri.png" alt="Niri Workspaces" width="310"></a> | <a href="media/screenshots/settings.png"><img src="media/screenshots/settings.png" alt="Illustrated EdgeZ Settings home" width="310"></a> |
 
 ### Audio Visualizer
 
